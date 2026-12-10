@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-10",
+ "kind": "daily",
+ "number": 1,
+ "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-10/",
+ "date": "2026-12-10",
+ "date_long": "quinta-feira, 10 de dezembro de 2026",
+ "published_at": "2026-12-10T21:12:49.202405+00:00",
+ "headline": {
+  "title": "lerobot Release v0.7.1",
+  "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
+  "topic": "robotica",
+  "summary": "⚠️ Breaking changes (v0.7.0 -> v0.7.1) - Trackio on by default (#5217): logged-in users' runs now sync to a private /lerobot-trackio Space."
+ },
+ "counts_por_caderno": {
+  "cabe": 4,
+  "llm": 6,
+  "inferencia": 3,
+  "robotica": 3,
+  "edge": 1,
+  "maker": 3,
+  "multimodal": 2,
+  "homelab": 1,
+  "investigacao": 1,
+  "manchete": 1,
+  "radar": 10
+ },
+ "faco_ja": 26,
+ "top_items": [
+  {
+   "title": "lerobot Release v0.7.1",
+   "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
+   "topic": "robotica",
+   "score_geral": 100,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "ComfyUI v0.48.0",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+   "topic": "multimodal",
+   "score_geral": 94,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "topic": "multimodal",
+   "score_geral": 84,
+   "fit_verdict": "cabe",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "BambuStudio 2.9.2.65 Public Release",
+   "url": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65",
+   "topic": "maker",
+   "score_geral": 83,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "topic": "llm",
+   "score_geral": 78,
+   "fit_verdict": "só CPU/offload",
+   "bancada_verdict": "faço já"
+  }
+ ]
+}

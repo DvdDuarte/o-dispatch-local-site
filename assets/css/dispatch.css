@@ -1,0 +1,139 @@
+/* O Dispatch Local — folha de estilo escrita à mão. Sem frameworks, sem build. */
+
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../fonts/eb-garamond-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "EB Garamond"; font-style: italic; font-weight: 400; font-display: swap;
+  src: url("../fonts/eb-garamond-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 600; font-display: swap;
+  src: url("../fonts/eb-garamond-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("../fonts/playfair-display-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 900; font-display: swap;
+  src: url("../fonts/playfair-display-latin-900-normal.woff2") format("woff2"); }
+
+:root {
+  --paper: #f7f3e9;
+  --ink: #14110f;
+  --muted: #5a524a;
+  --rule: #c9c0b1;
+  --accent: #a3161a;
+  --accent-ink: #ffffff;
+  --link: #14110f;
+  --body: "EB Garamond", Garamond, "Times New Roman", Georgia, serif;
+  --display: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
+  --measure: 72rem;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #16130f;
+    --ink: #ede6d8;
+    --muted: #b3a998;
+    --rule: #4a4238;
+    --accent: #ff7b72;
+    --accent-ink: #16130f;
+    --link: #ede6d8;
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0 auto; padding: 0 1rem 2rem; max-width: var(--measure);
+  background: var(--paper); color: var(--ink);
+  font: 1.125rem/1.5 var(--body); font-kerning: normal;
+  font-variant-ligatures: common-ligatures oldstyle-nums;
+}
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--paper); padding: .5rem 1rem; }
+.skip:focus { left: 1rem; z-index: 10; }
+.muted { color: var(--muted); }
+
+/* Cabeçalho */
+.masthead { text-align: center; padding-top: .75rem; }
+.masthead__top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem;
+  font-size: .85rem; color: var(--muted); border-bottom: 1px solid var(--rule); padding-bottom: .35rem; }
+.masthead__top nav a { color: var(--muted); }
+.masthead__title { margin: .4rem 0 .35rem; padding-bottom: .12em; font: 900 clamp(2.4rem, 9vw, 5.25rem)/1 var(--display);
+  letter-spacing: -.01em; }
+.masthead__title a { text-decoration: none; }
+.masthead__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem;
+  border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink);
+  padding: .3rem 0; font-variant: small-caps; letter-spacing: .04em; font-size: .95rem; }
+
+/* Lista de cadernos */
+.sections { border-bottom: 1px solid var(--rule); margin-bottom: 1rem; }
+.sections ul { list-style: none; margin: 0; padding: .4rem 0; display: flex; flex-wrap: wrap;
+  justify-content: center; gap: .15rem 1.1rem; font-variant: small-caps; letter-spacing: .05em; }
+.sections a { text-decoration: none; }
+.sections a:hover, .sections a[aria-current] { text-decoration: underline; }
+
+/* Manchete */
+.lead { border-bottom: 1px solid var(--ink); padding-bottom: 1rem; margin-bottom: 1rem; }
+.kicker { margin: 0; font-variant: small-caps; letter-spacing: .08em; color: var(--accent); font-weight: 600; }
+.lead__title { margin: .2rem 0 .4rem; font: 700 clamp(1.8rem, 5vw, 3rem)/1.08 var(--display); }
+.lead__title a { text-decoration: none; }
+.lead__summary { font-size: 1.25rem; max-width: 46rem; }
+.lead .byline { clear: both; }
+.dropcap::first-letter { float: left; font: 900 3.6em/.8 var(--display); padding: .06em .08em 0 0; color: var(--accent); }
+
+/* Cadernos */
+.section { border-top: 1px solid var(--ink); padding-top: .35rem; margin-top: 1.25rem; }
+.section__title { margin: 0 0 .6rem; font: 600 1.35rem/1.2 var(--body); font-variant: small-caps;
+  letter-spacing: .06em; border-bottom: 1px solid var(--rule); padding-bottom: .25rem; }
+.section__more { float: right; font-size: .85rem; font-variant: normal; letter-spacing: 0; color: var(--muted); }
+.section__note { margin: -.3rem 0 .6rem; font-size: .9rem; color: var(--muted); font-style: italic; }
+.columns { columns: 1; column-gap: 2rem; column-rule: 1px solid var(--rule); }
+@media (min-width: 40rem) { .columns { columns: 2; } }
+@media (min-width: 64rem) { .columns { columns: 3; } }
+.story { break-inside: avoid; margin: 0 0 1.1rem; }
+.story__title { margin: 0 0 .2rem; font: 700 1.2rem/1.2 var(--display); hyphens: auto; }
+.story__title a { text-decoration: none; }
+.story__title a:hover { text-decoration: underline; }
+.story__orig { margin: 0 0 .2rem; font-size: .85rem; font-style: italic; color: var(--muted); }
+.story__summary { margin: .25rem 0; hyphens: auto; }
+.byline { margin: .15rem 0 0; font-size: .85rem; color: var(--muted); }
+.byline a { color: var(--muted); }
+
+/* Badges */
+.badges { margin: .1rem 0; line-height: 1.9; }
+.badges:empty { display: none; }
+.badge { display: inline-block; font: 600 .72rem/1.3 var(--body); letter-spacing: .05em;
+  text-transform: uppercase; padding: .05rem .4rem; margin-right: .25rem; border: 1px solid var(--accent); color: var(--accent); }
+.badge--hw, .badge--bench { background: var(--accent); color: var(--accent-ink); }
+.badge--claim { border-style: dashed; color: var(--ink); border-color: var(--ink); }
+.badge--effort { vertical-align: middle; }
+
+/* Radar, tendências, arquivo */
+.radar, .trends, .archive { margin: 0; padding-left: 1.2rem; }
+.radar li, .trends li, .archive li { margin: .2rem 0; }
+.archive__year { font: 700 1.6rem var(--display); margin: 1rem 0 .2rem; }
+.archive__month { margin: .6rem 0 .2rem; font-variant: small-caps; letter-spacing: .05em; }
+.empty { font-style: italic; color: var(--muted); }
+
+/* Pesquisa */
+.search__form { display: grid; grid-template-columns: max-content 1fr; gap: .4rem .8rem; align-items: center; max-width: 40rem; }
+.search__form input[type="search"], .search__form input[type="text"], .search__form select {
+  font: inherit; padding: .3rem .4rem; background: var(--paper); color: var(--ink); border: 1px solid var(--ink); }
+.search__form .check { grid-column: 1 / -1; }
+
+/* Rodapé */
+.colophon { margin-top: 2rem; border-top: 3px double var(--ink); padding-top: .5rem; font-size: .9rem; color: var(--muted); }
+.editorial h2 { font: 600 1rem var(--body); font-variant: small-caps; letter-spacing: .06em; margin: 0 0 .25rem; color: var(--ink); }
+
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* Impressão */
+@media print {
+  :root { --paper: #fff; --ink: #000; --muted: #333; --rule: #999; --accent: #000; --accent-ink: #fff; }
+  body { max-width: none; font-size: 10.5pt; padding: 0; }
+  .skip, .masthead__top nav, .sections, .section__more, .search, .colophon p:last-child { display: none; }
+  .columns { columns: 2; }
+  a { text-decoration: none; }
+  .story__title a::after { content: ""; }
+  .section, .story { break-inside: avoid; }
+  .badge { border: 1px solid #000; background: none; color: #000; }
+}

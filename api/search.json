@@ -1,0 +1,567 @@
+{
+ "schema_version": 1,
+ "items": [
+  {
+   "title": "lerobot Release v0.7.1",
+   "summary": "⚠️ Breaking changes (v0.7.0 -> v0.7.1) - Trackio on by default (#5217): logged-in users' runs now sync to a private /lerobot-trackio Space.",
+   "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
+   "edition": "2026-12-10",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "lerobot",
+    "release",
+    "robot",
+    "mujoco",
+    "bambu lab p2s",
+    "so-101 / lerobot"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Phonon TTS now speaks 15 languages",
+   "summary": "In October earlier this year, we released Phonon, a small text-to-speech (TTS) model that runs on your own device. Since then the Phonon models have passed one million downloads on Hugging Face.",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "edition": "2026-12-10",
+   "topic": "multimodal",
+   "topic_label": "Voz, Imagem & Multimodal",
+   "tags": [
+    "tts",
+    "text-to-speech",
+    "speech",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+   "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world.",
+   "url": "https://huggingface.co/papers/2612.14607",
+   "edition": "2026-12-10",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "vla",
+    "mujoco",
+    "isaac"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "summary": "Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family.",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "edition": "2026-12-10",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "weights",
+    "gguf",
+    "checkpoint"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Which Way Does the Bias Go? The Implied Objectives of Reward-Dependent Sampling in RLVR",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.14065",
+   "edition": "2026-12-10",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "we propose",
+    "benchmark"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "summary": "In collaboration with Google Cloud, we’re exploring how advances in model architecture, training methodology, and large-scale AI infrastructure can enable more capable and efficient open models.",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "edition": "2026-12-10",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "language model",
+    "weights",
+    "checkpoint",
+    "bambu lab p2s"
+   ],
+   "fit": "só CPU/offload",
+   "bancada": "faço já"
+  },
+  {
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "summary": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) Dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon.",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "edition": "2026-12-10",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "language model",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+   "summary": "Given an input X, a large language model (LLM) outputs the probability P(Y mid X) that an output Y will follow. An LLM uses such probabilities to generate text, and a user may interpret a high probability as confidence that the output is correct.",
+   "url": "https://huggingface.co/papers/2612.12407",
+   "edition": "2026-12-10",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "llm",
+    "language model",
+    "instruct",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+   "summary": "Modelo sergiogmn/Qwen4-35B-A3B-Cyber-GGUF (image-text-to-text). Etiquetas: gguf, qwen4, moe, imatrix, gsq, rco, cybersecurity, red-teaming, lora, llama.cpp, tintero, conversational",
+   "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+   "edition": "2026-12-10",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "gguf",
+    "qwen4",
+    "moe",
+    "imatrix",
+    "gsq",
+    "rco",
+    "cybersecurity",
+    "red-teaming"
+   ],
+   "fit": "só CPU/offload",
+   "bancada": "n/a"
+  },
+  {
+   "title": "The Open Data Behind Nemotron Models",
+   "summary": "",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "edition": "2026-12-10",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "instruct",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "edition": "2026-12-10",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "llm",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "vllm v0.35.0",
+   "summary": "v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)! * New models: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685,…",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+   "edition": "2026-12-10",
+   "topic": "inferencia",
+   "topic_label": "Inferência & tooling",
+   "tags": [
+    "vllm",
+    "release",
+    "kernel",
+    "throughput",
+    "speculative decoding",
+    "fp8",
+    "bambu lab p2s"
+   ],
+   "fit": "não cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "transformers Release v5.27.0",
+   "summary": "",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+   "edition": "2026-12-10",
+   "topic": "inferencia",
+   "topic_label": "Inferência & tooling",
+   "tags": [
+    "transformers",
+    "release",
+    "vllm",
+    "kernel",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "exllamav3 1.7.2",
+   "summary": "- Support DFlash2 for looped models (Inkling-2) - QoL improvements - Faster and more precise autotune - Bugfixes - Many optimizations Full Changelog: https://github.com/turboderp-org/exllamav3/compare/v1.7.1...v1.7.2",
+   "url": "https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.2",
+   "edition": "2026-12-10",
+   "topic": "inferencia",
+   "topic_label": "Inferência & tooling",
+   "tags": [
+    "exllamav3",
+    "release",
+    "exllama"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment",
+   "summary": "A robotics team may have several trained policies for the same task but needs to choose one to deploy. Each policy controls the robot's actions, and choosing a poor one can lead to repeated failures.",
+   "url": "https://arxiv.org/abs/2612.13815",
+   "edition": "2026-12-10",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "robotics",
+    "bambu lab p2s",
+    "so-101 / lerobot"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model",
+   "summary": "Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object poses differ from those encountered during training.",
+   "url": "https://arxiv.org/abs/2612.14139",
+   "edition": "2026-12-10",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "vla",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies",
+   "summary": "Whole-body loco-manipulation for humanoid robots is becoming more complex with the advancement of the technical skills that can be produced.",
+   "url": "https://arxiv.org/abs/2612.13867",
+   "edition": "2026-12-10",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "humanoid",
+    "mujoco"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "summary": "On December 9th, 2026, the European Commission published Evaluating AI Models for Harmful Manipulation, with evaluators at CeSIA, Apart Research, Transluce, Equistamp, Prolific, FAR.AI, and Princeton University, commissioned by the European AI Office.",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "edition": "2026-12-10",
+   "topic": "edge",
+   "topic_label": "Edge AI & Embarcados",
+   "tags": [
+    "arm"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "BambuStudio 2.9.2.65 Public Release",
+   "summary": "This Bambu Studio release fixes several known issues. You can download the Flathub version for Linux from Bambu Studio on Flathub The Flathub version is maintained by @hadess ; thanks to him for his outstanding work.",
+   "url": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65",
+   "edition": "2026-12-10",
+   "topic": "maker",
+   "topic_label": "Maker & Impressão 3D",
+   "tags": [
+    "bambustudio",
+    "release",
+    "filament",
+    "bambu",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "PrusaSlicer 2.9.8",
+   "summary": "This is final release of PrusaSlicer 2.9.8. This is a small maintenance release fixing several security vulnerabilities, a crash of all native message dialogs on macOS 27 and missing G-code preview with recent NVIDIA drivers.",
+   "url": "https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8",
+   "edition": "2026-12-10",
+   "topic": "maker",
+   "topic_label": "Maker & Impressão 3D",
+   "tags": [
+    "prusaslicer",
+    "release",
+    "slicer",
+    "prusa"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "OrcaSlicer V2.5.3 Official Release",
+   "summary": "What's Changed This is the OrcaSlicer V2.5.3 release, a maintenance update on top of 2.5.2. Thank you to everyone who reported problems with 2.5.2!",
+   "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3",
+   "edition": "2026-12-10",
+   "topic": "maker",
+   "topic_label": "Maker & Impressão 3D",
+   "tags": [
+    "orcaslicer",
+    "release",
+    "slicer",
+    "filament",
+    "bambu",
+    "prusa",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "ComfyUI v0.48.0",
+   "summary": "Highlights * Ideogram 4.6 * Spark attention on both Nvidia and AMD: use the \"Model Sparse Attention\" node. * Fast PAN2 * 38 layers yue 2 finetune * Direct3D-V3 * Many frontend node graph UX improvements.",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+   "edition": "2026-12-10",
+   "topic": "multimodal",
+   "topic_label": "Voz, Imagem & Multimodal",
+   "tags": [
+    "comfyui",
+    "release",
+    "text-to-speech",
+    "speech",
+    "flux",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "ComfyUI v0.47.0",
+   "summary": "What's Changed * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918 * Preserve frontend contract evidence in CodeRabbit reviews by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/17173 * [Partner Nodes]…",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
+   "edition": "2026-12-10",
+   "topic": "multimodal",
+   "topic_label": "Voz, Imagem & Multimodal",
+   "tags": [
+    "comfyui",
+    "release",
+    "speech",
+    "flux",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "WAGO joins Works with Home Assistant",
+   "summary": "Works with Home Assistant grows again with a brand new partner as we welcome WAGO to the program 🎉 The German electrical connection and automation specialist brings six Matter-based devices to our certified list – relays and blind controls, each with a Thread or Wi-Fi version,…",
+   "url": "https://home-assistant.io/blog/2026/12/10/wago-joins-works-with-home-assistant",
+   "edition": "2026-12-10",
+   "topic": "homelab",
+   "topic_label": "Homelab & Casa Inteligente",
+   "tags": [
+    "home assistant",
+    "matter"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.14019",
+   "edition": "2026-12-10",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "benchmark",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "summary": "",
+   "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "edition": "2026-12-10",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "gguf",
+    "llama-cpp",
+    "abliterated",
+    "uncensored",
+    "quantization",
+    "tensor-transplant",
+    "unsloth",
+    "dynamic",
+    "moe",
+    "bambu lab p2s"
+   ],
+   "fit": "só CPU/offload",
+   "bancada": "faço já"
+  },
+  {
+   "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+   "summary": "Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop.",
+   "url": "https://arxiv.org/abs/2612.13899",
+   "edition": "2026-12-10",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "vla",
+    "isaac"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "Social touch from a humanoid robot can modulate medial frontal negativity",
+   "summary": "This study explored the emotional effects of social touch in human-robot interaction (HRI) by examining participants' responses to the Ultimatum Game (UG).",
+   "url": "https://arxiv.org/abs/2612.14267",
+   "edition": "2026-12-10",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "humanoid"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real",
+   "summary": "Robots that interact with people need natural interaction data, which records both sides of an interaction together with the actions behind them.",
+   "url": "https://arxiv.org/abs/2612.14294",
+   "edition": "2026-12-10",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "humanoid",
+    "sim2real",
+    "gripper"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.15352",
+   "edition": "2026-12-10",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "benchmark",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.14240",
+   "edition": "2026-12-10",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "benchmark",
+    "bambu lab p2s"
+   ],
+   "fit": "só CPU/offload",
+   "bancada": "faço já"
+  },
+  {
+   "title": "How Predictable Is Expert Routing in MoE Models?",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.13265",
+   "edition": "2026-12-10",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "language model",
+    "moe",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.14279",
+   "edition": "2026-12-10",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "transformers Release v5.25.0",
+   "summary": "",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+   "edition": "2026-12-10",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "transformers",
+    "release",
+    "language model",
+    "weights",
+    "instruct",
+    "open-weight"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.13865",
+   "edition": "2026-12-10",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  }
+ ]
+}
