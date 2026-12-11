@@ -1,70 +1,66 @@
 {
  "schema_version": 1,
- "edition_id": "2026-12-10",
+ "edition_id": "2026-12-11",
  "kind": "daily",
- "number": 1,
- "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-10/",
- "date": "2026-12-10",
- "date_long": "quinta-feira, 10 de dezembro de 2026",
- "published_at": "2026-12-10T21:12:49.202405+00:00",
+ "number": 2,
+ "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-11/",
+ "date": "2026-12-11",
+ "date_long": "sexta-feira, 11 de dezembro de 2026",
+ "published_at": "2026-12-11T17:49:45.197618+00:00",
  "headline": {
-  "title": "lerobot Release v0.7.1",
-  "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
-  "topic": "robotica",
-  "summary": "⚠️ Breaking changes (v0.7.0 -> v0.7.1) - Trackio on by default (#5217): logged-in users' runs now sync to a private /lerobot-trackio Space."
+  "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+  "url": "https://huggingface.co/papers/2612.16310",
+  "topic": "llm",
+  "summary": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training."
  },
  "counts_por_caderno": {
   "cabe": 4,
-  "llm": 6,
-  "inferencia": 3,
-  "robotica": 3,
-  "edge": 1,
-  "maker": 3,
-  "multimodal": 2,
-  "homelab": 1,
-  "investigacao": 1,
+  "llm": 5,
+  "robotica": 6,
+  "homelab": 3,
+  "investigacao": 6,
   "manchete": 1,
   "radar": 10
  },
- "faco_ja": 26,
+ "faco_ja": 33,
  "top_items": [
   {
-   "title": "lerobot Release v0.7.1",
-   "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
-   "topic": "robotica",
-   "score_geral": 100,
-   "fit_verdict": "n/a",
+   "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+   "url": "https://huggingface.co/papers/2612.16310",
+   "topic": "llm",
+   "score_geral": 79,
+   "fit_verdict": "cabe com quantização",
    "bancada_verdict": "faço já"
   },
   {
-   "title": "ComfyUI v0.48.0",
-   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
-   "topic": "multimodal",
-   "score_geral": 94,
-   "fit_verdict": "n/a",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "Phonon TTS now speaks 15 languages",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
-   "topic": "multimodal",
+   "title": "esphome 2026.11.3",
+   "url": "https://github.com/esphome/esphome/releases/tag/2026.11.3",
+   "topic": "homelab",
    "score_geral": 84,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "Nanbeige/Nanbeige4.3-3B-GGUF",
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
+   "topic": "llm",
+   "score_geral": 76,
    "fit_verdict": "cabe",
    "bancada_verdict": "faço já"
   },
   {
-   "title": "BambuStudio 2.9.2.65 Public Release",
-   "url": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65",
-   "topic": "maker",
-   "score_geral": 83,
+   "title": "Critical security update in Home Assistant 2026.12.2",
+   "url": "https://home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2",
+   "topic": "homelab",
+   "score_geral": 81,
    "fit_verdict": "n/a",
    "bancada_verdict": "faço já"
   },
   {
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+   "url": "https://huggingface.co/papers/2612.16321",
    "topic": "llm",
-   "score_geral": 78,
+   "score_geral": 73,
    "fit_verdict": "só CPU/offload",
    "bancada_verdict": "faço já"
   }

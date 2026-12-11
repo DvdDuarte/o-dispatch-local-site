@@ -2,6 +2,15 @@
  "schema_version": 1,
  "editions": [
   {
+   "edition_id": "2026-12-11",
+   "kind": "daily",
+   "number": 2,
+   "date": "2026-12-11",
+   "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-11/",
+   "items": 35,
+   "headline": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs"
+  },
+  {
    "edition_id": "2026-12-10",
    "kind": "daily",
    "number": 1,
