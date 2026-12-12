@@ -1,67 +1,69 @@
 {
  "schema_version": 1,
- "edition_id": "2026-12-11",
+ "edition_id": "2026-12-12",
  "kind": "daily",
- "number": 2,
- "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-11/",
- "date": "2026-12-11",
- "date_long": "sexta-feira, 11 de dezembro de 2026",
- "published_at": "2026-12-11T17:49:45.197618+00:00",
+ "number": 3,
+ "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-12/",
+ "date": "2026-12-12",
+ "date_long": "sábado, 12 de dezembro de 2026",
+ "published_at": "2026-12-12T17:28:15.221744+00:00",
  "headline": {
-  "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
-  "url": "https://huggingface.co/papers/2612.16310",
+  "title": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
   "topic": "llm",
-  "summary": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training."
+  "summary": "Modelo huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF (image-text-to-text). Etiquetas: transformers, gguf, abliterated, uncensored, huihui, unsloth, qwen, qwen4_moe, gsq, rco, quantization, mixed-precision"
  },
  "counts_por_caderno": {
   "cabe": 4,
   "llm": 5,
-  "robotica": 6,
-  "homelab": 3,
+  "robotica": 4,
+  "edge": 1,
+  "multimodal": 3,
   "investigacao": 6,
+  "industria": 1,
   "manchete": 1,
   "radar": 10
  },
- "faco_ja": 33,
+ "faco_ja": 19,
  "top_items": [
   {
-   "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
-   "url": "https://huggingface.co/papers/2612.16310",
-   "topic": "llm",
-   "score_geral": 79,
-   "fit_verdict": "cabe com quantização",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "esphome 2026.11.3",
-   "url": "https://github.com/esphome/esphome/releases/tag/2026.11.3",
-   "topic": "homelab",
-   "score_geral": 84,
-   "fit_verdict": "n/a",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "Nanbeige/Nanbeige4.3-3B-GGUF",
-   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
+   "title": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+   "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
    "topic": "llm",
    "score_geral": 76,
-   "fit_verdict": "cabe",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "Critical security update in Home Assistant 2026.12.2",
-   "url": "https://home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2",
-   "topic": "homelab",
-   "score_geral": 81,
-   "fit_verdict": "n/a",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-   "url": "https://huggingface.co/papers/2612.16321",
-   "topic": "llm",
-   "score_geral": 73,
    "fit_verdict": "só CPU/offload",
+   "bancada_verdict": "n/a"
+  },
+  {
+   "title": "Genesis v1.5.1",
+   "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1",
+   "topic": "robotica",
+   "score_geral": 71,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "só acompanhar"
+  },
+  {
+   "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+   "url": "https://huggingface.co/papers/2612.15464",
+   "topic": "llm",
+   "score_geral": 77,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "n/a"
+  },
+  {
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "topic": "multimodal",
+   "score_geral": 77,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "n/a"
+  },
+  {
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "url": "https://huggingface.co/papers/2612.14777",
+   "topic": "investigacao",
+   "score_geral": 61,
+   "fit_verdict": "cabe com quantização",
    "bancada_verdict": "faço já"
   }
  ]

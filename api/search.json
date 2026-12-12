@@ -2,6 +2,496 @@
  "schema_version": 1,
  "items": [
   {
+   "title": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+   "summary": "Modelo huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF (image-text-to-text). Etiquetas: transformers, gguf, abliterated, uncensored, huihui, unsloth, qwen, qwen4_moe, gsq, rco, quantization, mixed-precision",
+   "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+   "edition": "2026-12-12",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "transformers",
+    "gguf",
+    "abliterated",
+    "uncensored",
+    "huihui",
+    "unsloth",
+    "qwen",
+    "qwen4_moe",
+    "moe"
+   ],
+   "fit": "só CPU/offload",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.14777",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.16496",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "benchmark"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.15508",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "The Occupancy Curve: Why Note-Placement Accuracy Depends on How Full the Folder Already Is",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.15573",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+   "summary": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully.",
+   "url": "https://huggingface.co/papers/2612.15464",
+   "edition": "2026-12-12",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "instruct",
+    "fine-tune"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+   "summary": "Despite rapid progress in instruction-guided image editing, reliably executing complex edits remains challenging. Existing benchmarks offer only a fragmented view of editing complexity, failing to systematically characterize the factors governing real-world difficulty.",
+   "url": "https://huggingface.co/papers/2612.16893",
+   "edition": "2026-12-12",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "instruct"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "summary": "",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "edition": "2026-12-12",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "llm"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "thinkingmachines/Inkling-2-Mini-Base",
+   "summary": "Modelo thinkingmachines/Inkling-2-Mini-Base (image-text-to-text). Etiquetas: transformers, safetensors, inkling2_loop, image-text-to-text, moe, endpoints_compatible, 8-bit, modelopt",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+   "edition": "2026-12-12",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "transformers",
+    "safetensors",
+    "inkling2_loop",
+    "image-text-to-text",
+    "moe",
+    "endpoints_compatible",
+    "8-bit",
+    "modelopt"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+   "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution.",
+   "url": "https://huggingface.co/papers/2612.16400",
+   "edition": "2026-12-12",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "llm"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Genesis v1.5.1",
+   "summary": "This release brings a major visual overhaul to the rasterizer while making it faster and adding richer debug views. Scene export and trajectory recording now cover all entity types.",
+   "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1",
+   "edition": "2026-12-12",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "genesis",
+    "release"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "werob: turning operator shift descriptions into ROS-compatible action graphs for service robots",
+   "summary": "Hi all, this is the team at werob, a systems integrator for service robotics in Hamburg, Germany. Disclosure: this post is about our own work.",
+   "url": "https://discourse.openrobotics.org/t/werob-turning-operator-shift-descriptions-into-ros-compatible-action-graphs-for-service-robots/60837",
+   "edition": "2026-12-12",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "robotics",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.13611",
+   "edition": "2026-12-12",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "vla",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "This Week at Open Robotics Headquarters",
+   "summary": "The past week has been full of travel and conversations. Vanessa went to the SF Bay Area to attend IEEE Humanoids to present a talk with Kat and to do an interview for the Automated podcast.",
+   "url": "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters/60826",
+   "edition": "2026-12-12",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "robotics",
+    "humanoid"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+   "summary": "Adding visual supervision reshapes the gradients of a gated language model, and we ask where. Shrinking one visual input toward zero raises its answer-loss gradient by up to twenty-three orders of magnitude, yet thirteen released multimodal checkpoints respond very differently.",
+   "url": "https://huggingface.co/papers/2612.15170",
+   "edition": "2026-12-12",
+   "topic": "edge",
+   "topic_label": "Edge AI & Embarcados",
+   "tags": [
+    "npu"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases.",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "edition": "2026-12-12",
+   "topic": "multimodal",
+   "topic_label": "Voz, Imagem & Multimodal",
+   "tags": [
+    "speech",
+    "vision-language"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "piper1-gpl v1.9.1",
+   "summary": "- Fix a memory leak in the espeak-ng phonemizer (#421) - espeakbridge.get_phonemes kept an extra reference to every clause it returned, so long-running processes such as piper.http_server, wyoming-piper and the Home Assistant add-on grew by about 160 bytes per clause, without…",
+   "url": "https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1",
+   "edition": "2026-12-12",
+   "topic": "multimodal",
+   "topic_label": "Voz, Imagem & Multimodal",
+   "tags": [
+    "piper1-gpl",
+    "release",
+    "tts",
+    "piper",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure.",
+   "url": "https://huggingface.co/papers/2612.17346",
+   "edition": "2026-12-12",
+   "topic": "multimodal",
+   "topic_label": "Voz, Imagem & Multimodal",
+   "tags": [
+    "diffusion",
+    "image generation"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+   "summary": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge.",
+   "url": "https://huggingface.co/papers/2612.17119",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "we propose",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Agentic Video Motion Editing with Point Tracks",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.17336",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.16851",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "we propose",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.17335",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.17284",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2609.38492",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Cosmopolitan v5.0",
+   "summary": "",
+   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+   "edition": "2026-12-12",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.16118",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "we propose",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.14489",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Can Coding Agents Build Search Engines?",
+   "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios?",
+   "url": "https://huggingface.co/papers/2612.16984",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "benchmark"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Detecting unreported random number generation in scientific papers",
+   "summary": "",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image.",
+   "url": "https://huggingface.co/papers/2612.17246",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.15818",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.15525",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "we propose",
+    "benchmark",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.15742",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "we propose",
+    "benchmark",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Show HN: Building a Peer to Peer \"Internet\"",
+   "summary": "",
+   "url": "https://github.com/plainprince/pwb",
+   "edition": "2026-12-12",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.15773",
+   "edition": "2026-12-12",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "benchmark"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
    "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
    "summary": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training.",
    "url": "https://huggingface.co/papers/2612.16310",

@@ -2,6 +2,15 @@
  "schema_version": 1,
  "editions": [
   {
+   "edition_id": "2026-12-12",
+   "kind": "daily",
+   "number": 3,
+   "date": "2026-12-12",
+   "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-12/",
+   "items": 35,
+   "headline": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF"
+  },
+  {
    "edition_id": "2026-12-11",
    "kind": "daily",
    "number": 2,
