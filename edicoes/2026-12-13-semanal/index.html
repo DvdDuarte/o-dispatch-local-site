@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Dispatch Local — domingo, 13 de dezembro de 2026</title>
+<meta name="description" content="lerobot Release v0.7.1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow"><link rel="icon" href="data:,">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/dispatch.css?v=728811bfbd">
+<link rel="alternate" type="application/rss+xml" title="O Dispatch Local" href="../../feed.xml">
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<header class="masthead">
+  <div class="masthead__top">
+    <span>LLMs, Robótica e Maker — da bancada para a bancada</span>
+    <nav aria-label="Páginas"><a href="../../index.html">Última edição</a> · <a href="../../arquivo.html">Arquivo</a> · <a href="../../feed.xml">RSS</a></nav>
+  </div>
+  <p class="masthead__title"><a href="../../index.html">O Dispatch Local</a></p>
+<div class="masthead__meta">
+  <span>Domingo, 13 de dezembro de 2026</span>
+  <span>Edição semanal · N.º 5</span>
+  <span>93 notícias</span>
+</div>
+</header>
+<nav class="sections" aria-label="Cadernos">
+  <ul>
+<li><a href="#manchete">Manchete</a></li><li><a href="#cabe-na-tua-maquina">Cabe na tua máquina</a></li><li><a href="#llm">LLMs — modelos &amp; pesos</a></li><li><a href="#inferencia">Inferência &amp; tooling</a></li><li><a href="#robotica">Robótica &amp; Embodied AI</a></li><li><a href="#edge">Edge AI &amp; Embarcados</a></li><li><a href="#maker">Maker &amp; Impressão 3D</a></li><li><a href="#multimodal">Voz, Imagem &amp; Multimodal</a></li><li><a href="#homelab">Homelab &amp; Casa Inteligente</a></li><li><a href="#investigacao">Investigação</a></li><li><a href="#industria">Indústria &amp; Geral</a></li><li><a href="#tendencias">Tendências</a></li><li><a href="#radar">Radar</a></li><li><a href="#bancada">Ideias para a bancada</a></li>  </ul>
+</nav>
+<main id="conteudo" tabindex="-1">
+<section id="manchete" class="lead" aria-labelledby="manchete-t">
+  <p class="kicker" id="manchete-t">Manchete · Robótica &amp; Embodied AI</p>
+  <h1 class="lead__title"><a href="https://github.com/huggingface/lerobot/releases/tag/v0.7.1" rel="noopener">lerobot Release v0.7.1</a></h1>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">teleoperação</span></p>
+<p class="lead__summary dropcap" lang="en">⚠️ Breaking changes (v0.7.0 -&gt; v0.7.1) - Trackio on by default (#5217): logged-in users&#39; runs now sync to a private /lerobot-trackio Space.</p>  <p class="byline">huggingface/lerobot · <time datetime="2026-12-10T15:58:04+00:00">10 dez. 15:58</time></p>
+</section>
+
+<section id="cabe-na-tua-maquina" class="section" aria-labelledby="cabe-na-tua-maquina-t">
+  <h2 class="section__title" id="cabe-na-tua-maquina-t">Cabe na tua máquina</h2>
+<p class="section__note">Executável numa RTX 3060 de 12 GB. Os valores de VRAM são estimativas heurísticas.</p>  <div class="columns">
+<article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.16310" rel="noopener">Into the Continuum: Efficient Semi-Continuous Diffusion LLMs</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~5.8 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://huggingface.co/blog/phonon-15-languages" rel="noopener">Phonon TTS now speaks 15 languages</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe · ~2.4 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">In October earlier this year, we released Phonon, a small text-to-speech (TTS) model that runs on your own device. Since then the Phonon models have passed one million downloads on Hugging Face.</p>  <p class="byline">Hugging Face — blog · <time datetime="2026-12-10T00:00:00+00:00">10 dez. 00:00</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF" rel="noopener">Nanbeige/Nanbeige4.3-3B-GGUF</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe · ~3.1 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Modelo Nanbeige/Nanbeige4.3-3B-GGUF (text-generation). Etiquetas: gguf, llama.cpp, ollama, quantization, qat, llm, nanbeige, agent, text-generation, en, zh, endpoints_compatible</p>  <p class="byline">Hugging Face — modelos em trending · <time datetime="2026-12-08T01:37:23+00:00">8 dez. 01:37</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.14607" rel="noopener">SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~5.1 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-08T19:00:00+00:00">8 dez. 19:00</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/blog/qvac/transcribepsy2" rel="noopener">QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe · ~1.4 GB (est.)</span><span class="badge badge--bench">faço já</span><span class="badge badge--claim">alegado</span></p>
+<p class="story__summary" lang="en">Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family.</p>  <p class="byline">Hugging Face — blog · <time datetime="2026-12-10T09:18:08+00:00">10 dez. 09:18</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://github.com/huggingface/transformers/releases/tag/v5.25.0" rel="noopener">transformers Release v5.25.0</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~11.3 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">huggingface/transformers · <time datetime="2026-12-01T18:05:19+00:00">1 dez. 18:05</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.17232" rel="noopener">EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe · ~2.8 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.14065" rel="noopener">Which Way Does the Bias Go? The Implied Objectives of Reward-Dependent Sampling in RLVR</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe · ~4.4 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">arXiv cs.LG · <time datetime="2026-12-10T05:00:00+00:00">10 dez. 05:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.16496" rel="noopener">Unlocking Compositional Visual Generation via Reinforcement Learning</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~6.5 GB (est.)</span><span class="badge badge--bench">faço já</span><span class="badge badge--claim">alegado</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://github.com/huggingface/transformers/releases/tag/v5.27.0" rel="noopener">transformers Release v5.27.0</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe · ~5.9 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">huggingface/transformers · <time datetime="2026-12-07T17:05:26+00:00">7 dez. 17:05</time></p>
+</article>  </div>
+</section>
+<section id="llm" class="section" aria-labelledby="llm-t">
+  <h2 class="section__title" id="llm-t">LLMs — modelos &amp; pesos <a class="section__more" href="../../temas/llm.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.16321" rel="noopener">JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~25.1 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/blog/allenai/google-cloud-neurips" rel="noopener">Training the next Olmo with Google Cloud TPUs</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~23.1 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">In collaboration with Google Cloud, we’re exploring how advances in model architecture, training methodology, and large-scale AI infrastructure can enable more capable and efficient open models.</p>  <p class="byline">Hugging Face — blog · <time datetime="2026-12-10T15:05:52+00:00">10 dez. 15:05</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF" rel="noopener">SC117/Qwen4-35B-A3B-abliterated-UD-GGUF</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~25.1 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Modelo SC117/Qwen4-35B-A3B-abliterated-UD-GGUF (image-text-to-text). Etiquetas: gguf, llama-cpp, abliterated, uncensored, quantization, tensor-transplant, unsloth, dynamic, moe, mixture-of-experts, qwen4, long-context</p>  <p class="byline">Hugging Face — modelos em trending · <time datetime="2026-12-04T14:01:48+00:00">4 dez. 14:01</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF" rel="noopener">nokeepai/Qwen4-35B-A3B-Unbound-GGUF</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~25.1 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Modelo nokeepai/Qwen4-35B-A3B-Unbound-GGUF (image-text-to-text). Etiquetas: gguf, llama.cpp, qwen4, qwen4_moe, abliterated, uncensored, roleplay, image-text-to-text, endpoints_compatible, imatrix, conversational</p>  <p class="byline">Hugging Face — modelos em trending · <time datetime="2026-12-05T09:25:30+00:00">5 dez. 09:25</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx" rel="noopener">What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">não verificado</span></p>
+<p class="story__summary" lang="en">What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) Dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon.</p>  <p class="byline">Hugging Face — blog · <time datetime="2026-12-09T19:14:53+00:00">9 dez. 19:14</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.15230" rel="noopener">Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~19.6 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">A search agent&#39;s open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI).</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-08T19:00:00+00:00">8 dez. 19:00</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" rel="noopener">unsloth/Qwen4-35B-A3B-GGUF</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~25.1 GB (est.)</span></p>
+<p class="story__summary" lang="en">Modelo unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text). Etiquetas: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, endpoints_compatible, conversational</p>  <p class="byline">Hugging Face — modelos em trending · <time datetime="2026-12-03T04:11:31+00:00">3 dez. 04:11</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF" rel="noopener">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~25.1 GB (est.)</span></p>
+<p class="story__summary" lang="en">Modelo ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text). Etiquetas: gguf, gsq, rco, quantization, mixed-precision, ist-daslab, moe, qwen4, image-text-to-text</p>  <p class="byline">Hugging Face — modelos em trending · <time datetime="2026-12-05T18:27:15+00:00">5 dez. 18:27</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata" rel="noopener">SC117/Qwen4-35B-A3B-abliterated-Strata</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~25.1 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Hugging Face — modelos em trending · <time datetime="2026-12-04T19:15:06+00:00">4 dez. 19:15</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF" rel="noopener">orcarouter/Qwen4-35B-A3B-abliterated-GGUF</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~25.1 GB (est.)</span></p>
+<p class="story__summary" lang="en">Modelo orcarouter/Qwen4-35B-A3B-abliterated-GGUF (text-generation). Etiquetas: gguf, llama.cpp, local, qwen, qwen4, moe, reasoning, coding, agentic, abliterated, uncensored, text-generation</p>  <p class="byline">Hugging Face — modelos em trending · <time datetime="2026-12-04T05:56:38+00:00">4 dez. 05:56</time></p>
+</article>  </div>
+</section>
+<section id="inferencia" class="section" aria-labelledby="inferencia-t">
+  <h2 class="section__title" id="inferencia-t">Inferência &amp; tooling <a class="section__more" href="../../temas/inferencia.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.3" rel="noopener">exllamav3 1.7.3</a></h3>
+  <p class="badges"></p>
+<p class="story__summary" lang="en">- Add NanbeigeForCausalLM - Add SenseNovaLoopForConditionalGeneration - Sysmem cache for n-gram embeddings (default on Windows) - Sysmem offloading for QSA/DSA cache (Qwen4, DSv4.1, etc.) - Reduced VRAM usage for MLA model cache (GLM5.3 etc.) - Fix some RTX 3090 prefill…</p>  <p class="byline">turboderp-org/exllamav3 · <time datetime="2026-12-12T19:53:22+00:00">12 dez. 19:53</time></p>
+</article><article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" rel="noopener">vllm v0.35.0</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)! * New models: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685,…</p>  <p class="byline">vllm-project/vllm · <time datetime="2026-12-08T11:07:57+00:00">8 dez. 11:07</time></p>
+</article><article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://github.com/sgl-project/sglang/releases/tag/v1.0.0" rel="noopener">sglang v1.0.0</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">sgl-project/sglang · <time datetime="2026-12-04T22:25:32+00:00">4 dez. 22:25</time></p>
+</article><article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.2" rel="noopener">exllamav3 1.7.2</a></h3>
+  <p class="badges"></p>
+<p class="story__summary" lang="en">- Support DFlash2 for looped models (Inkling-2) - QoL improvements - Faster and more precise autotune - Bugfixes - Many optimizations Full Changelog: https://github.com/turboderp-org/exllamav3/compare/v1.7.1...v1.7.2</p>  <p class="byline">turboderp-org/exllamav3 · <time datetime="2026-12-09T22:03:58+00:00">9 dez. 22:03</time></p>
+</article><article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.1" rel="noopener">exllamav3 1.7.1</a></h3>
+  <p class="badges"></p>
+<p class="story__summary" lang="en">- Much reduced VRAM overhead for larger chunk sizes - CPU kernels in Windows wheels now built with Clang - TP fixes for Hy4 - Tokenizer fixes - Tuning for GB10/DGX Spark - Many other optimizations Full Changelog: https://github.com/turboderp-org/exllamav3/compare/v1.7.0...v1.7.1</p>  <p class="byline">turboderp-org/exllamav3 · <time datetime="2026-12-07T19:49:31+00:00">7 dez. 19:49</time></p>
+</article><article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.0" rel="noopener">exllamav3 1.7.0</a></h3>
+  <p class="badges"></p>
+  <p class="byline">turboderp-org/exllamav3 · <time datetime="2026-12-04T15:18:03+00:00">4 dez. 15:18</time></p>
+</article><article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://github.com/turboderp-org/exllamav3/releases/tag/v1.6.9" rel="noopener">exllamav3 1.6.9</a></h3>
+  <p class="badges"></p>
+  <p class="byline">turboderp-org/exllamav3 · <time datetime="2026-12-02T17:41:18+00:00">2 dez. 17:41</time></p>
+</article><article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://github.com/turboderp-org/exllamav3/releases/tag/v1.6.8" rel="noopener">exllamav3 1.6.8</a></h3>
+  <p class="badges"></p>
+  <p class="byline">turboderp-org/exllamav3 · <time datetime="2026-12-01T01:36:27+00:00">1 dez. 01:36</time></p>
+</article><article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://github.com/huggingface/transformers/releases/tag/v5.25.1" rel="noopener">transformers Patch release v5.25.1</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">huggingface/transformers · <time datetime="2026-12-02T17:30:34+00:00">2 dez. 17:30</time></p>
+</article><article class="story" data-topic="inferencia">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.16694" rel="noopener">Edit What Matters: Context-Aware Sparse Inference for Visual Editing</a></h3>
+  <p class="badges"></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article>  </div>
+</section>
+<section id="robotica" class="section" aria-labelledby="robotica-t">
+  <h2 class="section__title" id="robotica-t">Robótica &amp; Embodied AI <a class="section__more" href="../../temas/robotica.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.17172" rel="noopener">PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~19.6 GB (est.)</span><span class="badge badge--bench">faço já</span><span class="badge badge--claim">alegado</span></p>
+<p class="story__summary" lang="en">Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.13815" rel="noopener">Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">A robotics team may have several trained policies for the same task but needs to choose one to deploy. Each policy controls the robot&#39;s actions, and choosing a poor one can lead to repeated failures.</p>  <p class="byline">arXiv cs.RO · <time datetime="2026-12-10T05:00:00+00:00">10 dez. 05:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.17132" rel="noopener">Real-Time VLAs with World Model Foresight</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">não verificado</span><span class="badge badge--claim">alegado</span></p>
+<p class="story__summary" lang="en">The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://discourse.openrobotics.org/t/ros2-agent-kit-agent-skills-and-policy-gates-for-ai-assisted-ros-2-development/60884" rel="noopener">🤖 ros2-agent-kit: agent skills and policy gates for AI-assisted ROS 2 development</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Hi all I would like to share ros2-agent-kit, a set of agent skills, hooks, and checks for ROS 2 development. It works with Claude Code, Codex, and Gemini CLI from one source tree. overview slidedeck more details Why I built it AI-assisted development is here to stay.</p>  <p class="byline">ROS Discourse · <time datetime="2026-12-13T01:03:44+00:00">13 dez. 01:03</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.16041" rel="noopener">BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Enabling humanoid robots to perform diverse real-world tasks autonomously often requires carefully designed control hierarchies and large-scale model training, making it costly to deploy these capabilities on new humanoid embodiments.</p>  <p class="byline">arXiv cs.RO · <time datetime="2026-12-11T05:00:00+00:00">11 dez. 05:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.14139" rel="noopener">Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object poses differ from those encountered during training.</p>  <p class="byline">arXiv cs.RO · <time datetime="2026-12-10T05:00:00+00:00">10 dez. 05:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.13611" rel="noopener">VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">não verificado</span></p>
+<p class="story__summary" lang="en">Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-07T19:00:00+00:00">7 dez. 19:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://github.com/google-deepmind/mujoco/releases/tag/4.1.0" rel="noopener">mujoco 4.1.0</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">google-deepmind/mujoco · <time datetime="2026-12-01T16:22:28+00:00">1 dez. 16:22</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.15836" rel="noopener">FoosBench: A Real-Robot Adversarial Benchmark</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">não verificado</span></p>
+<p class="story__summary" lang="en">Can vision-language-action (VLA) models act effectively in dynamic and strategic environments under real-time constraints?</p>  <p class="byline">arXiv cs.RO · <time datetime="2026-12-11T05:00:00+00:00">11 dez. 05:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://discourse.openrobotics.org/t/robot-fleet-simulator-with-vda-5050-support/60896" rel="noopener">Robot fleet simulator with VDA 5050 support</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Hi everyone, I am working on a project to simulate robot fleets: botsim It supports VDA 5050 and LIF layouts, job dispatching, traffic control, batteries and charging. It runs headless, and you can replay a run in a viewer.</p>  <p class="byline">ROS Discourse · <time datetime="2026-12-13T09:33:49+00:00">13 dez. 09:33</time></p>
+</article>  </div>
+</section>
+<section id="edge" class="section" aria-labelledby="edge-t">
+  <h2 class="section__title" id="edge-t">Edge AI &amp; Embarcados <a class="section__more" href="../../temas/edge.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="edge">
+  <h3 class="story__title"><a href="https://huggingface.co/blog/evaleval-eu-ai-office" rel="noopener">Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</a></h3>
+  <p class="badges"></p>
+<p class="story__summary" lang="en">On December 9th, 2026, the European Commission published Evaluating AI Models for Harmful Manipulation, with evaluators at CeSIA, Apart Research, Transluce, Equistamp, Prolific, FAR.AI, and Princeton University, commissioned by the European AI Office.</p>  <p class="byline">Hugging Face — blog · <time datetime="2026-12-10T00:00:00+00:00">10 dez. 00:00</time></p>
+</article><article class="story" data-topic="edge">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.13740" rel="noopener">Uncertain-Input Wiener-Laguerre Models</a></h3>
+  <p class="badges"></p>
+  <p class="byline">arXiv eess.SY · <time datetime="2026-12-10T05:00:00+00:00">10 dez. 05:00</time></p>
+</article><article class="story" data-topic="edge">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.15170" rel="noopener">When Gates Block Context: Faint Visual Inputs in Multimodal Models</a></h3>
+  <p class="badges"></p>
+<p class="story__summary" lang="en">Adding visual supervision reshapes the gradients of a gated language model, and we ask where. Shrinking one visual input toward zero raises its answer-loss gradient by up to twenty-three orders of magnitude, yet thirteen released multimodal checkpoints respond very differently.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-08T19:00:00+00:00">8 dez. 19:00</time></p>
+</article><article class="story" data-topic="edge">
+  <h3 class="story__title"><a href="https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support" rel="noopener">Raspberry Pi 5 sees suspend to RAM support</a></h3>
+  <p class="badges"></p>
+  <p class="byline">Hacker News — primeira página (Algolia) · <time datetime="2026-12-07T17:43:00+00:00">7 dez. 17:43</time> · <a href="https://news.ycombinator.com/item?id=50798046" rel="noopener">discussão</a></p>
+</article>  </div>
+</section>
+<section id="maker" class="section" aria-labelledby="maker-t">
+  <h2 class="section__title" id="maker-t">Maker &amp; Impressão 3D <a class="section__more" href="../../temas/maker.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="maker">
+  <h3 class="story__title"><a href="https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3" rel="noopener">OrcaSlicer V2.5.3 Official Release</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">What&#39;s Changed This is the OrcaSlicer V2.5.3 release, a maintenance update on top of 2.5.2. Thank you to everyone who reported problems with 2.5.2!</p>  <p class="byline">OrcaSlicer/OrcaSlicer · <time datetime="2026-11-28T14:41:42+00:00">28 nov. 14:41</time></p>
+</article><article class="story" data-topic="maker">
+  <h3 class="story__title"><a href="https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65" rel="noopener">BambuStudio 2.9.2.65 Public Release</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">This Bambu Studio release fixes several known issues. You can download the Flathub version for Linux from Bambu Studio on Flathub The Flathub version is maintained by @hadess ; thanks to him for his outstanding work.</p>  <p class="byline">bambulab/BambuStudio · <time datetime="2026-12-08T03:03:00+00:00">8 dez. 03:03</time></p>
+</article><article class="story" data-topic="maker">
+  <h3 class="story__title"><a href="https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8" rel="noopener">PrusaSlicer 2.9.8</a></h3>
+  <p class="badges"></p>
+<p class="story__summary" lang="en">This is final release of PrusaSlicer 2.9.8. This is a small maintenance release fixing several security vulnerabilities, a crash of all native message dialogs on macOS 27 and missing G-code preview with recent NVIDIA drivers.</p>  <p class="byline">prusa3d/PrusaSlicer · <time datetime="2026-12-10T15:10:29+00:00">10 dez. 15:10</time></p>
+</article><article class="story" data-topic="maker">
+  <h3 class="story__title"><a href="https://tylerwhughes.com/accordion" rel="noopener">Play accordion on your laptop keyboard</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Hacker News — primeira página (Algolia) · <time datetime="2026-12-09T19:05:51+00:00">9 dez. 19:05</time> · <a href="https://news.ycombinator.com/item?id=50827153" rel="noopener">discussão</a></p>
+</article>  </div>
+</section>
+<section id="multimodal" class="section" aria-labelledby="multimodal-t">
+  <h2 class="section__title" id="multimodal-t">Voz, Imagem &amp; Multimodal <a class="section__more" href="../../temas/multimodal.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0" rel="noopener">ComfyUI v0.48.0</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Highlights * Ideogram 4.6 * Spark attention on both Nvidia and AMD: use the &#34;Model Sparse Attention&#34; node. * Fast PAN2 * 38 layers yue 2 finetune * Direct3D-V3 * Many frontend node graph UX improvements.</p>  <p class="byline">Comfy-Org/ComfyUI · <time datetime="2026-12-09T20:37:32+00:00">9 dez. 20:37</time></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0" rel="noopener">ComfyUI v0.47.0</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">What&#39;s Changed * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918 * Preserve frontend contract evidence in CodeRabbit reviews by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/17173 * [Partner Nodes]…</p>  <p class="byline">Comfy-Org/ComfyUI · <time datetime="2026-12-02T04:46:26+00:00">2 dez. 04:46</time></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.0" rel="noopener">piper1-gpl v1.9.0</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">- Rename the Python package from piper to piper_tts (#182) - The unrelated mouse configuration tool libratbag/piper also installs site-packages/piper/ and /usr/bin/piper, so a system package manager could not install both - Use from piper_tts import PiperVoice and python3 -m…</p>  <p class="byline">OHF-Voice/piper1-gpl · <time datetime="2026-12-03T19:57:00+00:00">3 dez. 19:57</time></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.17346" rel="noopener">Code as Pixels: Language Model Programs for Better Image Diffusion</a></h3>
+  <p class="badges"><span class="badge badge--claim">alegado</span></p>
+<p class="story__summary" lang="en">Traditional computer graphics separates building a scene&#39;s layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.15631" rel="noopener">Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</a></h3>
+  <p class="badges"></p>
+<p class="story__summary" lang="en">Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-08T19:00:00+00:00">8 dez. 19:00</time></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://zyphra.com/our-work/zaya1.5-8b-diffusion" rel="noopener">ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~6.5 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Hacker News — primeira página (Algolia) · <time datetime="2026-12-10T19:39:30+00:00">10 dez. 19:39</time> · <a href="https://news.ycombinator.com/item?id=50843159" rel="noopener">discussão</a></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1" rel="noopener">piper1-gpl v1.9.1</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">- Fix a memory leak in the espeak-ng phonemizer (#421) - espeakbridge.get_phonemes kept an extra reference to every clause it returned, so long-running processes such as piper.http_server, wyoming-piper and the Home Assistant add-on grew by about 160 bytes per clause, without…</p>  <p class="byline">OHF-Voice/piper1-gpl · <time datetime="2026-12-11T17:18:57+00:00">11 dez. 17:18</time></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.14481" rel="noopener">Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion</a></h3>
+  <p class="badges"></p>
+<p class="story__summary" lang="en">Few-step text-to-image generation can be achieved by distilling a pretrained diffusion model with Distribution Matching Distillation (DMD), or by training a generator directly on data with drifting models.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-08T19:00:00+00:00">8 dez. 19:00</time></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.12549" rel="noopener">WaDi: Weight Direction-aware Distillation for Few-step Visual Generation</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~23.8 GB (est.)</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-07T19:00:00+00:00">7 dez. 19:00</time></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.08438" rel="noopener">GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">alegado</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-07T19:00:00+00:00">7 dez. 19:00</time></p>
+</article>  </div>
+</section>
+<section id="homelab" class="section" aria-labelledby="homelab-t">
+  <h2 class="section__title" id="homelab-t">Homelab &amp; Casa Inteligente <a class="section__more" href="../../temas/homelab.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="homelab">
+  <h3 class="story__title"><a href="https://github.com/esphome/esphome/releases/tag/2026.11.3" rel="noopener">esphome 2026.11.3</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">[!IMPORTANT] Security update. The Docker image now bundles ESPHome Device Builder 1.28.2, which replaces orjson with the patched meteorjson fork. orjson has publicly disclosed critical vulnerabilities with no fixed release.</p>  <p class="byline">esphome/esphome · <time datetime="2026-12-10T22:26:06+00:00">10 dez. 22:26</time></p>
+</article><article class="story" data-topic="homelab">
+  <h3 class="story__title"><a href="https://home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2" rel="noopener">Critical security update in Home Assistant 2026.12.2</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Please update your Home Assistant to 2026.12.2 now to fix critical security vulnerabilities. There is no evidence the vulnerabilities were exploited in any Home Assistant instance.</p>  <p class="byline">Home Assistant — blog · <time datetime="2026-12-11T00:00:01+00:00">11 dez. 00:00</time></p>
+</article><article class="story" data-topic="homelab">
+  <h3 class="story__title"><a href="https://home-assistant.io/blog/2026/12/10/wago-joins-works-with-home-assistant" rel="noopener">WAGO joins Works with Home Assistant</a></h3>
+  <p class="badges"></p>
+<p class="story__summary" lang="en">Works with Home Assistant grows again with a brand new partner as we welcome WAGO to the program 🎉 The German electrical connection and automation specialist brings six Matter-based devices to our certified list – relays and blind controls, each with a Thread or Wi-Fi version,…</p>  <p class="byline">Home Assistant — blog · <time datetime="2026-12-10T00:00:01+00:00">10 dez. 00:00</time></p>
+</article><article class="story" data-topic="homelab">
+  <h3 class="story__title"><a href="https://github.com/esphome/esphome/releases/tag/2026.11.2" rel="noopener">esphome 2026.11.2</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">esphome/esphome · <time datetime="2026-12-02T07:48:11+00:00">2 dez. 07:48</time></p>
+</article><article class="story" data-topic="homelab">
+  <h3 class="story__title"><a href="https://github.com/zwave-js/zwave-js-ui/releases/tag/v11.28.0" rel="noopener">zwave-js-ui Release 11.28.0</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">11.28.0 (2026-12-11) ✨ Features * bump zwave-js@15.34.1 (#4965) (cda9624) * ui: allow multiple devices in one device values configuration entry (#4959) (050ddeb) * ui: mesh health list on the floorplan map (C) (#4929) (c9e479b), closes #4858 #4877 #4901 🐛 Bug Fixes * cap the…</p>  <p class="byline">zwave-js/zwave-js-ui · <time datetime="2026-12-11T10:51:27+00:00">11 dez. 10:51</time></p>
+</article><article class="story" data-topic="homelab">
+  <h3 class="story__title"><a href="https://github.com/Koenkk/zigbee2mqtt/releases/tag/2.14.4" rel="noopener">zigbee2mqtt 2.14.4</a></h3>
+  <p class="badges"><span class="badge badge--claim">não verificado</span></p>
+  <p class="byline">Koenkk/zigbee2mqtt · <time datetime="2026-12-01T22:38:16+00:00">1 dez. 22:38</time></p>
+</article><article class="story" data-topic="homelab">
+  <h3 class="story__title"><a href="https://lwn.net/Articles/1113166" rel="noopener">A critical Home Assistant bug</a></h3>
+  <p class="badges"></p>
+  <p class="byline">Hacker News — primeira página (Algolia) · <time datetime="2026-12-12T17:04:55+00:00">12 dez. 17:04</time> · <a href="https://news.ycombinator.com/item?id=50867211" rel="noopener">discussão</a></p>
+</article><article class="story" data-topic="homelab">
+  <h3 class="story__title"><a href="https://openhomefoundation.org/blog/friction-as-a-feature-new-research-on-home-assistant-energy-management" rel="noopener">Friction as a feature? New research on Home Assistant energy management</a></h3>
+  <p class="badges"></p>
+  <p class="byline">Home Assistant — blog · <time datetime="2026-12-10T00:00:01+00:00">10 dez. 00:00</time></p>
+</article><article class="story" data-topic="homelab">
+  <h3 class="story__title"><a href="https://home-assistant.io/blog/2026/12/02/release-202612" rel="noopener">2026.12: Under cover 🪟</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Home Assistant — blog · <time datetime="2026-12-02T00:00:00+00:00">2 dez. 00:00</time></p>
+</article><article class="story" data-topic="homelab">
+  <h3 class="story__title"><a href="https://home-assistant.io/blog/2026/12/01/companion-app-ending-support-for-android-6" rel="noopener">Companion app: Ending support for Android 6.0</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Home Assistant — blog · <time datetime="2026-12-01T00:00:00+00:00">1 dez. 00:00</time></p>
+</article>  </div>
+</section>
+<section id="investigacao" class="section" aria-labelledby="investigacao-t">
+  <h2 class="section__title" id="investigacao-t">Investigação <a class="section__more" href="../../temas/investigacao.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.17181" rel="noopener">3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.17119" rel="noopener">CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.17336" rel="noopener">Agentic Video Motion Editing with Point Tracks</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.15692" rel="noopener">Deciding Sets and Exact Tests for Comparing Long-Video Frame Selectors</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~5.8 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">arXiv cs.CV · <time datetime="2026-12-11T05:00:00+00:00">11 dez. 05:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.15966" rel="noopener">Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Surrogate-based benchmarking replaces expensive function evaluations in black-box optimization (BBO) with a cheap regression model fit to logged data. But conclusions drawn on the surrogate are useful only if they transfer to the objective it replaces.</p>  <p class="byline">arXiv cs.LG · <time datetime="2026-12-11T05:00:00+00:00">11 dez. 05:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.14019" rel="noopener">KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe · ~2.1 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">arXiv cs.LG · <time datetime="2026-12-10T05:00:00+00:00">10 dez. 05:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.11425" rel="noopener">Code2LiveDeck: Agentic Generation of Dynamic Presentations</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~7.2 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-06T19:00:00+00:00">6 dez. 19:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.11711" rel="noopener">Action Decision Models for Computer Use</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~7.2 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-06T19:00:00+00:00">6 dez. 19:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.16851" rel="noopener">Planopolis: From a Single Layout to a Realistic 3D Urban World</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">alegado</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.17335" rel="noopener">Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">alegado</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-09T19:00:00+00:00">9 dez. 19:00</time></p>
+</article>  </div>
+</section>
+<section id="industria" class="section" aria-labelledby="industria-t">
+  <h2 class="section__title" id="industria-t">Indústria &amp; Geral <a class="section__more" href="../../temas/industria.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="industria">
+  <h3 class="story__title"><a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf" rel="noopener">The abc conjecture [pdf]</a></h3>
+  <p class="badges"></p>
+  <p class="byline">Hacker News — primeira página (Algolia) · <time datetime="2026-12-12T18:11:14+00:00">12 dez. 18:11</time> · <a href="https://news.ycombinator.com/item?id=50867875" rel="noopener">discussão</a></p>
+</article><article class="story" data-topic="industria">
+  <h3 class="story__title"><a href="https://github.com/McFredward/TableTop-Beamer" rel="noopener">TableTop-Beamer: Atmospheric projection mapping for tabletop board games</a></h3>
+  <p class="badges"></p>
+  <p class="byline">Hacker News — primeira página (Algolia) · <time datetime="2026-12-12T17:02:50+00:00">12 dez. 17:02</time> · <a href="https://news.ycombinator.com/item?id=50867196" rel="noopener">discussão</a></p>
+</article><article class="story" data-topic="industria">
+  <h3 class="story__title"><a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" rel="noopener">Cosmopolitan v5.0</a></h3>
+  <p class="badges"></p>
+  <p class="byline">Hacker News — primeira página (Algolia) · <time datetime="2026-12-11T23:10:41+00:00">11 dez. 23:10</time> · <a href="https://news.ycombinator.com/item?id=50860580" rel="noopener">discussão</a></p>
+</article><article class="story" data-topic="industria">
+  <h3 class="story__title"><a href="https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md" rel="noopener">Extracting Smart Home Device Firmware with Electromagnetic Fault Injection</a></h3>
+  <p class="badges"></p>
+  <p class="byline">Hacker News — primeira página (Algolia) · <time datetime="2026-12-13T04:34:55+00:00">13 dez. 04:34</time> · <a href="https://news.ycombinator.com/item?id=50872883" rel="noopener">discussão</a></p>
+</article>  </div>
+</section>
+
+<section id="tendencias" class="section" aria-labelledby="tendencias-t">
+  <h2 class="section__title" id="tendencias-t">Tendências da semana</h2>
+  <ul class="trends">
+<li><strong>paper</strong> 258 menções <span class="muted">(semana anterior: 0)</span></li><li><strong>bambu lab p2s</strong> 215 menções <span class="muted">(semana anterior: 0)</span></li><li><strong>robot</strong> 78 menções <span class="muted">(semana anterior: 0)</span></li><li><strong>benchmark</strong> 68 menções <span class="muted">(semana anterior: 0)</span></li><li><strong>we propose</strong> 34 menções <span class="muted">(semana anterior: 0)</span></li><li><strong>moe</strong> 22 menções <span class="muted">(semana anterior: 0)</span></li><li><strong>robotics</strong> 19 menções <span class="muted">(semana anterior: 0)</span></li><li><strong>ros2</strong> 17 menções <span class="muted">(semana anterior: 0)</span></li>  </ul>
+</section>
+
+<section id="radar" class="section" aria-labelledby="radar-t">
+  <h2 class="section__title" id="radar-t">Radar</h2>
+  <ul class="radar">
+<li><a href="https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF" rel="noopener">OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF</a> <span class="muted">— Hugging Face — modelos em trending</span></li><li><a href="https://huggingface.co/papers/2612.16893" rel="noopener">C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions</a> <span class="muted">— Hugging Face — daily papers</span></li><li><a href="https://huggingface.co/papers/2612.12407" rel="noopener">Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models</a> <span class="muted">— Hugging Face — daily papers</span></li><li><a href="https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF" rel="noopener">huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF</a> <span class="muted">— Hugging Face — modelos em trending</span></li><li><a href="https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF" rel="noopener">sergiogmn/Qwen4-35B-A3B-Cyber-GGUF</a> <span class="muted">— Hugging Face — modelos em trending</span></li><li><a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF" rel="noopener">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</a> <span class="muted">— Hugging Face — modelos em trending</span></li><li><a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" rel="noopener">The Open Data Behind Nemotron Models</a> <span class="muted">— Hugging Face — blog</span></li><li><a href="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up" rel="noopener">Agents That Wake Up: How CUGA Listens, Acts and Reports Back</a> <span class="muted">— Hugging Face — blog</span></li><li><a href="https://arxiv.org/abs/2612.15964" rel="noopener">BAE: Machine Translation Evaluation Beyond Semantic Adequacy</a> <span class="muted">— arXiv cs.CL</span></li><li><a href="https://arxiv.org/abs/2612.15907" rel="noopener">Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation</a> <span class="muted">— arXiv cs.RO</span></li>  </ul>
+</section>
+
+<section id="bancada" class="section" aria-labelledby="bancada-t">
+  <h2 class="section__title" id="bancada-t">Ideias para a bancada</h2>
+  <div class="columns">
+    <article class="story idea">
+      <h3 class="story__title">Experimentar: lerobot Release v0.7.1 <span class="badge badge--effort" title="Esforço estimado">M</span></h3>
+      <p class="story__summary">⚠️ Breaking changes (v0.7.0 -&gt; v0.7.1) - Trackio on by default (#5217): logged-in users&#39; runs now sync to a private /lerobot-trackio Space. Detalhes e requisitos na fonte.</p>
+<p class="byline"><strong>Material:</strong> Bambu Lab P2S, SO-101 / LeRobot (por comprar; ver fonte)</p>      <p class="byline"><a href="https://github.com/huggingface/lerobot/releases/tag/v0.7.1" rel="noopener">fonte 1</a></p>
+    </article>
+    <article class="story idea">
+      <h3 class="story__title">Experimentar: ComfyUI v0.48.0 <span class="badge badge--effort" title="Esforço estimado">S</span></h3>
+      <p class="story__summary">Highlights * Ideogram 4.6 * Spark attention on both Nvidia and AMD: use the &#34;Model Sparse Attention&#34; node. * Fast PAN2 * 38 layers yue 2 finetune * Direct3D-V3 * Many frontend node graph UX improvements. Detalhes e requisitos na fonte.</p>
+<p class="byline"><strong>Material:</strong> Bambu Lab P2S, PC (i5 7ª ger., 32 GB, RTX 3060 12 GB)</p>      <p class="byline"><a href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0" rel="noopener">fonte 1</a></p>
+    </article>
+    <article class="story idea">
+      <h3 class="story__title">Experimentar: 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applicatio <span class="badge badge--effort" title="Esforço estimado">M</span></h3>
+      <p class="story__summary">Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. Detalhes e requisitos na fonte.</p>
+<p class="byline"><strong>Material:</strong> Bambu Lab P2S</p>      <p class="byline"><a href="https://huggingface.co/papers/2612.17181" rel="noopener">fonte 1</a></p>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="colophon">
+<section class="editorial" aria-label="Rodapé editorial">
+  <h2>Rodapé editorial</h2>
+  <p>36 fontes consultadas · 559 itens analisados · 466 descartados ·
+sem LLM (só regras e resumos extrativos) · 5 s</p>
+  <p class="muted">Marcadores: «não verificado» quando a fonte não esclarece se é autonomia real, teleoperação ou vídeo editado; «alegado» para resultados sem método. VRAM: estimativa (parâmetros × bits/8 × 1,15 + cache KV).</p>
+</section>
+  <p>O Dispatch Local · gerado localmente, sem rastreio nem CDN · <a href="../../arquivo.html">arquivo</a></p>
+</footer>
+</body>
+</html>
