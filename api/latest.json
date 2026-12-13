@@ -1,70 +1,70 @@
 {
  "schema_version": 1,
- "edition_id": "2026-12-12",
+ "edition_id": "2026-12-13",
  "kind": "daily",
- "number": 3,
- "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-12/",
- "date": "2026-12-12",
- "date_long": "sábado, 12 de dezembro de 2026",
- "published_at": "2026-12-12T17:28:15.221744+00:00",
+ "number": 4,
+ "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-13/",
+ "date": "2026-12-13",
+ "date_long": "domingo, 13 de dezembro de 2026",
+ "published_at": "2026-12-13T09:38:50.373494+00:00",
  "headline": {
-  "title": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-  "topic": "llm",
-  "summary": "Modelo huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF (image-text-to-text). Etiquetas: transformers, gguf, abliterated, uncensored, huihui, unsloth, qwen, qwen4_moe, gsq, rco, quantization, mixed-precision"
+  "title": "🤖 ros2-agent-kit: agent skills and policy gates for AI-assisted ROS 2 development",
+  "url": "https://discourse.openrobotics.org/t/ros2-agent-kit-agent-skills-and-policy-gates-for-ai-assisted-ros-2-development/60884",
+  "topic": "robotica",
+  "summary": "Hi all I would like to share ros2-agent-kit, a set of agent skills, hooks, and checks for ROS 2 development. It works with Claude Code, Codex, and Gemini CLI from one source tree. overview slidedeck more details Why I built it AI-assisted development is here to stay."
  },
  "counts_por_caderno": {
-  "cabe": 4,
-  "llm": 5,
-  "robotica": 4,
-  "edge": 1,
-  "multimodal": 3,
+  "cabe": 1,
+  "inferencia": 1,
+  "robotica": 5,
+  "maker": 1,
+  "homelab": 1,
   "investigacao": 6,
-  "industria": 1,
+  "industria": 4,
   "manchete": 1,
   "radar": 10
  },
- "faco_ja": 19,
+ "faco_ja": 9,
  "top_items": [
   {
-   "title": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-   "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-   "topic": "llm",
-   "score_geral": 76,
-   "fit_verdict": "só CPU/offload",
-   "bancada_verdict": "n/a"
-  },
-  {
-   "title": "Genesis v1.5.1",
-   "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1",
+   "title": "🤖 ros2-agent-kit: agent skills and policy gates for AI-assisted ROS 2 development",
+   "url": "https://discourse.openrobotics.org/t/ros2-agent-kit-agent-skills-and-policy-gates-for-ai-assisted-ros-2-development/60884",
    "topic": "robotica",
-   "score_geral": 71,
+   "score_geral": 68,
    "fit_verdict": "n/a",
-   "bancada_verdict": "só acompanhar"
-  },
-  {
-   "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
-   "url": "https://huggingface.co/papers/2612.15464",
-   "topic": "llm",
-   "score_geral": 77,
-   "fit_verdict": "n/a",
-   "bancada_verdict": "n/a"
-  },
-  {
-   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-   "url": "https://huggingface.co/papers/2612.15631",
-   "topic": "multimodal",
-   "score_geral": 77,
-   "fit_verdict": "n/a",
-   "bancada_verdict": "n/a"
-  },
-  {
-   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
-   "url": "https://huggingface.co/papers/2612.14777",
-   "topic": "investigacao",
-   "score_geral": 61,
-   "fit_verdict": "cabe com quantização",
    "bancada_verdict": "faço já"
+  },
+  {
+   "title": "Robot fleet simulator with VDA 5050 support",
+   "url": "https://discourse.openrobotics.org/t/robot-fleet-simulator-with-vda-5050-support/60896",
+   "topic": "robotica",
+   "score_geral": 62,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "The abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "topic": "industria",
+   "score_geral": 67,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "n/a"
+  },
+  {
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "topic": "industria",
+   "score_geral": 67,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "n/a"
+  },
+  {
+   "title": "I found re-used images in Alzheimer's papers",
+   "url": "https://science.caseyhandmer.com/alzheimers",
+   "topic": "investigacao",
+   "score_geral": 66,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "n/a"
   }
  ]
 }

@@ -2,6 +2,380 @@
  "schema_version": 1,
  "items": [
   {
+   "title": "🤖 ros2-agent-kit: agent skills and policy gates for AI-assisted ROS 2 development",
+   "summary": "Hi all I would like to share ros2-agent-kit, a set of agent skills, hooks, and checks for ROS 2 development. It works with Claude Code, Codex, and Gemini CLI from one source tree. overview slidedeck more details Why I built it AI-assisted development is here to stay.",
+   "url": "https://discourse.openrobotics.org/t/ros2-agent-kit-agent-skills-and-policy-gates-for-ai-assisted-ros-2-development/60884",
+   "edition": "2026-12-13",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "ros 2",
+    "ros2",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.09231",
+   "edition": "2026-12-13",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "bambu lab p2s"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "transformers Patch release v5.27.1",
+   "summary": "",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+   "edition": "2026-12-13",
+   "topic": "inferencia",
+   "topic_label": "Inferência & tooling",
+   "tags": [
+    "transformers",
+    "release",
+    "quantization"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Robot fleet simulator with VDA 5050 support",
+   "summary": "Hi everyone, I am working on a project to simulate robot fleets: botsim It supports VDA 5050 and LIF layouts, job dispatching, traffic control, batteries and charging. It runs headless, and you can replay a run in a viewer.",
+   "url": "https://discourse.openrobotics.org/t/robot-fleet-simulator-with-vda-5050-support/60896",
+   "edition": "2026-12-13",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Nav2 Lyrical 1.5.4: Breaking API Change",
+   "summary": "",
+   "url": "https://discourse.openrobotics.org/t/nav2-lyrical-1-5-4-breaking-api-change/60876",
+   "edition": "2026-12-13",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Tf2_shm - one TF buffer per machine",
+   "summary": "",
+   "url": "https://discourse.openrobotics.org/t/tf2-shm-one-tf-buffer-per-machine/60848",
+   "edition": "2026-12-13",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "ros2"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "Aerial Robotics Meeting - December 17th 2026",
+   "summary": "",
+   "url": "https://discourse.openrobotics.org/t/aerial-robotics-meeting-december-17th-2026/60853",
+   "edition": "2026-12-13",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "robotics",
+    "ros2",
+    "manipulator"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "Un-releasing never-built packages from Rolling and Lyrical",
+   "summary": "",
+   "url": "https://discourse.openrobotics.org/t/un-releasing-never-built-packages-from-rolling-and-lyrical/60842",
+   "edition": "2026-12-13",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "Play accordion on your laptop keyboard",
+   "summary": "",
+   "url": "https://tylerwhughes.com/accordion",
+   "edition": "2026-12-13",
+   "topic": "maker",
+   "topic_label": "Maker & Impressão 3D",
+   "tags": [
+    "keyboard",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "A critical Home Assistant bug",
+   "summary": "",
+   "url": "https://lwn.net/Articles/1113166",
+   "edition": "2026-12-13",
+   "topic": "homelab",
+   "topic_label": "Homelab & Casa Inteligente",
+   "tags": [
+    "home assistant"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "I found re-used images in Alzheimer's papers",
+   "summary": "",
+   "url": "https://science.caseyhandmer.com/alzheimers",
+   "edition": "2026-12-13",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "OriDomi – fold the DOM like paper",
+   "summary": "",
+   "url": "https://oridomi.dmotz.net/",
+   "edition": "2026-12-13",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.07307",
+   "edition": "2026-12-13",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "benchmark",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+   "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction.",
+   "url": "https://huggingface.co/papers/2611.40844",
+   "edition": "2026-12-13",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "benchmark"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.08451",
+   "edition": "2026-12-13",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.01299",
+   "edition": "2026-12-13",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "The abc conjecture [pdf]",
+   "summary": "",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "summary": "",
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+   "summary": "",
+   "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "BMDS – Bare Metal Do Stuff",
+   "summary": "",
+   "url": "https://github.com/jthwho/bmds",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+   "summary": "",
+   "url": "https://github.com/Pauli1Go/a12z-linux",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+   "summary": "",
+   "url": "https://github.com/dadanobel/ptolemy",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Ask HN: What are your favorite niche books?",
+   "summary": "In any domain, it could be learning a subject (e.g.",
+   "url": "https://news.ycombinator.com/item?id=50865757",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+   "summary": "",
+   "url": "https://github.com/Azzurriii/egron",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "RScode: A VSCode Clone in Rust",
+   "summary": "",
+   "url": "https://github.com/rokartur/rscode",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "The extended Riemann hypothesis",
+   "summary": "",
+   "url": "https://math.mit.edu/~drew/erh",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "summary": "",
+   "url": "https://openwall.com/lists/oss-security/2026/12/12/5",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+   "summary": "",
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "summary": "",
+   "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "How Diplomats See the World",
+   "summary": "",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "edition": "2026-12-13",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
    "title": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
    "summary": "Modelo huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF (image-text-to-text). Etiquetas: transformers, gguf, abliterated, uncensored, huihui, unsloth, qwen, qwen4_moe, gsq, rco, quantization, mixed-precision",
    "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",

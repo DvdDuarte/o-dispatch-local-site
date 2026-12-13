@@ -2,6 +2,15 @@
  "schema_version": 1,
  "editions": [
   {
+   "edition_id": "2026-12-13",
+   "kind": "daily",
+   "number": 4,
+   "date": "2026-12-13",
+   "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-13/",
+   "items": 30,
+   "headline": "🤖 ros2-agent-kit: agent skills and policy gates for AI-assisted ROS 2 development"
+  },
+  {
    "edition_id": "2026-12-12",
    "kind": "daily",
    "number": 3,
