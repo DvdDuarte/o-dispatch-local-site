@@ -2,6 +2,540 @@
  "schema_version": 1,
  "items": [
   {
+   "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+   "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness.",
+   "url": "https://huggingface.co/papers/2612.18324",
+   "edition": "2026-12-14",
+   "topic": "multimodal",
+   "topic_label": "Voz, Imagem & Multimodal",
+   "tags": [
+    "tts",
+    "text-to-speech",
+    "speech",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+   "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation.",
+   "url": "https://huggingface.co/papers/2612.18226",
+   "edition": "2026-12-14",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "llm",
+    "language model"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.17579",
+   "edition": "2026-12-14",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "we propose"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Show HN: Grad – open-source post-training stack for developers",
+   "summary": "",
+   "url": "https://github.com/gradiated/grad",
+   "edition": "2026-12-14",
+   "topic": "industria",
+   "topic_label": "Indústria & Geral",
+   "tags": [
+    "bambu lab p2s"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.17348",
+   "edition": "2026-12-14",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "benchmark"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery",
+   "summary": "Current paradigms for robotic manipulation impose a fundamental scaling bottleneck: embedding large language models (LLMs) directly in the control loop provides strong fault resilience, yet ties inference cost linearly to routine steps and task repetitions, whereas compiled…",
+   "url": "https://arxiv.org/abs/2612.17848",
+   "edition": "2026-12-14",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "paper",
+    "llm",
+    "language model",
+    "instruct",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "summary": "Modelo ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text). Etiquetas: gguf, llama.cpp, qwen4, moe, swift, gsq, rco, quantization, mixed-precision, reasoning, efficient-thinking, token-efficient",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "edition": "2026-12-14",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "gguf",
+    "llama.cpp",
+    "qwen4",
+    "moe",
+    "swift",
+    "gsq",
+    "rco",
+    "quantization"
+   ],
+   "fit": "só CPU/offload",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Optimal Energy Management for EV-Edge Collaborative LLM Fine-Tuning",
+   "summary": "Advanced electric vehicles (EVs) are becoming intelligent mobile terminals that rely on large language models (LLMs) to support intelligent driving assistance, in-vehicle entertainment, and human-vehicle interaction.",
+   "url": "https://arxiv.org/abs/2612.17394",
+   "edition": "2026-12-14",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "paper",
+    "llm",
+    "language model",
+    "fine-tune"
+   ],
+   "fit": "n/a",
+   "bancada": "n/a"
+  },
+  {
+   "title": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+   "summary": "",
+   "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+   "edition": "2026-12-14",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "gguf",
+    "llama.cpp",
+    "gemma4",
+    "voice",
+    "speech-to-speech",
+    "voice-agent",
+    "phone-call",
+    "conversational",
+    "bambu lab p2s"
+   ],
+   "fit": "só CPU/offload",
+   "bancada": "faço já"
+  },
+  {
+   "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.15490",
+   "edition": "2026-12-14",
+   "topic": "inferencia",
+   "topic_label": "Inferência & tooling",
+   "tags": [
+    "inference"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights.",
+   "url": "https://huggingface.co/papers/2612.17072",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Alpaca: An Interactive Platform for Social Robot Navigation",
+   "summary": "Benchmarking in social robot navigation is hindered by the lack of suitable platforms: existing solutions either lack functional capabilities or social presence.",
+   "url": "https://arxiv.org/abs/2612.17737",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "ros 2",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+   "summary": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction.",
+   "url": "https://arxiv.org/abs/2612.17766",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "gripper",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "bagwatch — a lightweight, pure-Python O(1)-RAM CLI for auditing ROS 2 .mcap bags (sensor freezes, system hitches, stalls, crash-bag recovery)",
+   "summary": "Hi everyone, I built a small open-source (MIT) CLI called bagwatch to speed up the first 5 minutes of ROS 2 .mcap post-mortems — answering “did a sensor silently freeze, did the whole machine hitch, did the robot stall, or did the clock drift?” before opening a multi-gigabyte…",
+   "url": "https://discourse.openrobotics.org/t/bagwatch-a-lightweight-pure-python-o-1-ram-cli-for-auditing-ros-2-mcap-bags-sensor-freezes-system-hitches-stalls-crash-bag-recovery/60924",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "ros 2",
+    "ros2",
+    "bambu lab p2s",
+    "raspberry pi 5"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.18627",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "só CPU/offload",
+   "bancada": "faço já"
+  },
+  {
+   "title": "NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation",
+   "summary": "Coordinated manipulation among independently controlled robots requires shared task understanding and compatible action execution, under partial observations and evolving workspace dynamics.",
+   "url": "https://arxiv.org/abs/2612.17748",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "vla"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
+   "summary": "Accurate and deployable Li-ion battery state-of-health (SOH) estimation is critical for safe and reliable operation in electric vehicles and other applications.",
+   "url": "https://arxiv.org/abs/2612.17790",
+   "edition": "2026-12-14",
+   "topic": "edge",
+   "topic_label": "Edge AI & Embarcados",
+   "tags": [
+    "paper",
+    "tinyml",
+    "microcontroller",
+    "npu"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "Optimal Joint State and Unknown Input Estimation for Linear Systems",
+   "summary": "In this paper, we address the problem of estimating internal states and unknown inputs to a stochastic discrete-time linear time-invariant (LTI) system. We consider an LTI system with potentially correlated, but zero-mean and white, process and measurement noise.",
+   "url": "https://arxiv.org/abs/2612.18236",
+   "edition": "2026-12-14",
+   "topic": "edge",
+   "topic_label": "Edge AI & Embarcados",
+   "tags": [
+    "paper",
+    "npu",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "A Periodic Fundamental Lemma and Exact Input Reconstruction",
+   "summary": "We study the reconstruction of the unknown input of a discrete-time linear time-invariant system from its output. An invariant zero on the unit circle renders the input nonunique even for bounded signals, irrespective of how much output is measured.",
+   "url": "https://arxiv.org/abs/2612.18256",
+   "edition": "2026-12-14",
+   "topic": "edge",
+   "topic_label": "Edge AI & Embarcados",
+   "tags": [
+    "paper",
+    "npu",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.17862",
+   "edition": "2026-12-14",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "benchmark",
+    "nf4"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.17467",
+   "edition": "2026-12-14",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "we propose",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy",
+   "summary": "Language-model interfaces reveal little about how text predictions are computed or how training differs from inference.",
+   "url": "https://arxiv.org/abs/2612.17593",
+   "edition": "2026-12-14",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.17349",
+   "edition": "2026-12-14",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "awq",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.17722",
+   "edition": "2026-12-14",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.17691",
+   "edition": "2026-12-14",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+   "summary": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets.",
+   "url": "https://huggingface.co/papers/2612.18396",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "humanoid",
+    "gripper",
+    "teleoperation"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "UruBots RoboCup@Home 2027 Team Description Paper",
+   "summary": "This paper describes ROBBIE, the domestic service robot developed by team UruBots at the Technological University of Uruguay (UTEC) for the RoboCup@Home 2027 Open Platform League.",
+   "url": "https://arxiv.org/abs/2612.17670",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "ros 2",
+    "manipulator",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Adaptive Event Detection and Communication for Multi-Robot Supervision",
+   "summary": "Supervising multi-robot teams in complex, unstructured environments places high cognitive demands on human operators.",
+   "url": "https://arxiv.org/abs/2612.17858",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+   "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified.",
+   "url": "https://huggingface.co/papers/2612.18985",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Poisoning Preference Learning through Indirect Behavioral Comparisons",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.17720",
+   "edition": "2026-12-14",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning",
+   "summary": "Deploying heterogeneous multi-agent systems in dynamic, unknown environments poses significant coordination challenges, particularly when global state information is unavailable and communication is intermittent.",
+   "url": "https://arxiv.org/abs/2612.17761",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer",
+   "summary": "Policies trained on wrist-camera observations are coupled to the gripper that collected them and degrade when deployed on another gripper. Proposed remedies hide the end-effector out of the model's attention, erase it from the image, or replace it with the target gripper.",
+   "url": "https://arxiv.org/abs/2612.17795",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "gripper",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "RoboFACTS: declare robot experiments once, and count only the trials that pass their checks (ROS 2 or plain Python)",
+   "summary": "",
+   "url": "https://discourse.openrobotics.org/t/robofacts-declare-robot-experiments-once-and-count-only-the-trials-that-pass-their-checks-ros-2-or-plain-python/60936",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "ros 2",
+    "ros2",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "A Common Language for Robot Task Comparison: Similarity Metrics Built on Timed Automata",
+   "summary": "Checking a rollout against a demonstration, a simulator against the real robot, or one controller against another means comparing two task executions.",
+   "url": "https://arxiv.org/abs/2612.17623",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "manipulator"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies",
+   "summary": "Executing a predefined task for a human is fundamentally different from interacting continuously with one.",
+   "url": "https://arxiv.org/abs/2612.17870",
+   "edition": "2026-12-14",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "vla"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
    "title": "🤖 ros2-agent-kit: agent skills and policy gates for AI-assisted ROS 2 development",
    "summary": "Hi all I would like to share ros2-agent-kit, a set of agent skills, hooks, and checks for ROS 2 development. It works with Claude Code, Codex, and Gemini CLI from one source tree. overview slidedeck more details Why I built it AI-assisted development is here to stay.",
    "url": "https://discourse.openrobotics.org/t/ros2-agent-kit-agent-skills-and-policy-gates-for-ai-assisted-ros-2-development/60884",

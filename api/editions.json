@@ -2,6 +2,15 @@
  "schema_version": 1,
  "editions": [
   {
+   "edition_id": "2026-12-14",
+   "kind": "daily",
+   "number": 6,
+   "date": "2026-12-14",
+   "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-14/",
+   "items": 35,
+   "headline": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models"
+  },
+  {
    "edition_id": "2026-12-13",
    "kind": "daily",
    "number": 4,
