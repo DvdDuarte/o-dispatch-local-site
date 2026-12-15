@@ -2,6 +2,15 @@
  "schema_version": 1,
  "editions": [
   {
+   "edition_id": "2026-12-15",
+   "kind": "daily",
+   "number": 7,
+   "date": "2026-12-15",
+   "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-15/",
+   "items": 35,
+   "headline": "ComfyUI v0.49.0"
+  },
+  {
    "edition_id": "2026-12-14",
    "kind": "daily",
    "number": 6,

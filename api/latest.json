@@ -1,67 +1,67 @@
 {
  "schema_version": 1,
- "edition_id": "2026-12-14",
+ "edition_id": "2026-12-15",
  "kind": "daily",
- "number": 6,
- "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-14/",
- "date": "2026-12-14",
- "date_long": "segunda-feira, 14 de dezembro de 2026",
- "published_at": "2026-12-14T18:55:20.968349+00:00",
+ "number": 7,
+ "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-15/",
+ "date": "2026-12-15",
+ "date_long": "terça-feira, 15 de dezembro de 2026",
+ "published_at": "2026-12-15T08:38:22.911073+00:00",
  "headline": {
-  "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
-  "url": "https://huggingface.co/papers/2612.18324",
+  "title": "ComfyUI v0.49.0",
+  "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
   "topic": "multimodal",
-  "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness."
+  "summary": "Highlights * ACE Music V1 Flash * Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the \"Seemless Tiling\" and \"Seemless Tiling (VAE)\" nodes."
  },
  "counts_por_caderno": {
   "cabe": 4,
-  "llm": 4,
-  "inferencia": 1,
+  "llm": 5,
   "robotica": 6,
-  "edge": 3,
+  "maker": 1,
+  "multimodal": 2,
   "investigacao": 6,
   "manchete": 1,
   "radar": 10
  },
- "faco_ja": 28,
+ "faco_ja": 22,
  "top_items": [
   {
-   "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
-   "url": "https://huggingface.co/papers/2612.18324",
+   "title": "ComfyUI v0.49.0",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
    "topic": "multimodal",
+   "score_geral": 94,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "OrcaSlicer V2.5.4 Official Release",
+   "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.4",
+   "topic": "maker",
+   "score_geral": 94,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "topic": "llm",
    "score_geral": 78,
    "fit_verdict": "cabe com quantização",
    "bancada_verdict": "faço já"
   },
   {
-   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-   "url": "https://huggingface.co/papers/2612.18226",
+   "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+   "url": "https://huggingface.co/papers/2612.20551",
    "topic": "llm",
-   "score_geral": 76,
-   "fit_verdict": "cabe com quantização",
+   "score_geral": 73,
+   "fit_verdict": "cabe",
    "bancada_verdict": "faço já"
   },
   {
-   "title": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery",
-   "url": "https://arxiv.org/abs/2612.17848",
+   "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
+   "url": "https://huggingface.co/papers/2612.19911",
    "topic": "llm",
-   "score_geral": 76,
-   "fit_verdict": "n/a",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-   "url": "https://huggingface.co/papers/2612.17072",
-   "topic": "robotica",
-   "score_geral": 74,
-   "fit_verdict": "n/a",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
-   "url": "https://arxiv.org/abs/2612.17579",
-   "topic": "investigacao",
-   "score_geral": 67,
+   "score_geral": 72,
    "fit_verdict": "cabe com quantização",
    "bancada_verdict": "faço já"
   }
