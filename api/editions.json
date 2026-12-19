@@ -2,6 +2,15 @@
  "schema_version": 1,
  "editions": [
   {
+   "edition_id": "2026-12-19",
+   "kind": "daily",
+   "number": 8,
+   "date": "2026-12-19",
+   "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-19/",
+   "items": 35,
+   "headline": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+  },
+  {
    "edition_id": "2026-12-15",
    "kind": "daily",
    "number": 7,

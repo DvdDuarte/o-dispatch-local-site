@@ -1,67 +1,68 @@
 {
  "schema_version": 1,
- "edition_id": "2026-12-15",
+ "edition_id": "2026-12-19",
  "kind": "daily",
- "number": 7,
- "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-15/",
- "date": "2026-12-15",
- "date_long": "terça-feira, 15 de dezembro de 2026",
- "published_at": "2026-12-15T08:38:22.911073+00:00",
+ "number": 8,
+ "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-19/",
+ "date": "2026-12-19",
+ "date_long": "sábado, 19 de dezembro de 2026",
+ "published_at": "2026-12-19T15:21:48.020142+00:00",
  "headline": {
-  "title": "ComfyUI v0.49.0",
-  "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
-  "topic": "multimodal",
-  "summary": "Highlights * ACE Music V1 Flash * Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the \"Seemless Tiling\" and \"Seemless Tiling (VAE)\" nodes."
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "topic": "edge",
+  "summary": "In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation. We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm."
  },
  "counts_por_caderno": {
-  "cabe": 4,
-  "llm": 5,
-  "robotica": 6,
-  "maker": 1,
+  "cabe": 3,
+  "llm": 6,
+  "robotica": 4,
+  "edge": 1,
   "multimodal": 2,
+  "homelab": 2,
   "investigacao": 6,
   "manchete": 1,
   "radar": 10
  },
- "faco_ja": 22,
+ "faco_ja": 23,
  "top_items": [
   {
-   "title": "ComfyUI v0.49.0",
-   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
-   "topic": "multimodal",
-   "score_geral": 94,
-   "fit_verdict": "n/a",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "OrcaSlicer V2.5.4 Official Release",
-   "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.4",
-   "topic": "maker",
-   "score_geral": 94,
-   "fit_verdict": "n/a",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "topic": "llm",
-   "score_geral": 78,
-   "fit_verdict": "cabe com quantização",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-   "url": "https://huggingface.co/papers/2612.20551",
-   "topic": "llm",
-   "score_geral": 73,
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "topic": "edge",
+   "score_geral": 82,
    "fit_verdict": "cabe",
    "bancada_verdict": "faço já"
   },
   {
-   "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
-   "url": "https://huggingface.co/papers/2612.19911",
+   "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
    "topic": "llm",
-   "score_geral": 72,
+   "score_geral": 83,
+   "fit_verdict": "só CPU/offload",
+   "bancada_verdict": "n/a"
+  },
+  {
+   "title": "piper1-gpl v1.9.2",
+   "url": "https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.2",
+   "topic": "multimodal",
+   "score_geral": 74,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "topic": "llm",
+   "score_geral": 78,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+   "url": "https://huggingface.co/papers/2612.29446",
+   "topic": "investigacao",
+   "score_geral": 68,
    "fit_verdict": "cabe com quantização",
    "bancada_verdict": "faço já"
   }
