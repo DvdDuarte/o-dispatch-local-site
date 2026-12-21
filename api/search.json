@@ -2,6 +2,536 @@
  "schema_version": 1,
  "items": [
   {
+   "title": "esphome 2026.12.2",
+   "summary": "- [esp32_ble] Keep the BLE memory on Arduino 4 esphome#24451 by @bdraco - [core] Stop the uninitialized warning in the entity state update on newer GCC esphome#24453 by @bdraco - [mdns] Bump espressif/mdns to 1.16.1 esphome#24484 by @nliaudat - [core] Replace invalid UTF-8 when…",
+   "url": "https://github.com/esphome/esphome/releases/tag/2026.12.2",
+   "edition": "2026-12-21",
+   "topic": "homelab",
+   "topic_label": "Homelab & Casa Inteligente",
+   "tags": [
+    "esphome",
+    "release",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+   "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise.",
+   "url": "https://huggingface.co/papers/2612.30317",
+   "edition": "2026-12-21",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "language model",
+    "checkpoint"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+   "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts?",
+   "url": "https://huggingface.co/papers/2612.30467",
+   "edition": "2026-12-21",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "language model",
+    "checkpoint",
+    "fine-tune"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.30448",
+   "edition": "2026-12-21",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "we propose",
+    "benchmark",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.28879",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "vla",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Cloning Atari Worlds: Learning Games in the Weights",
+   "summary": "Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning.",
+   "url": "https://huggingface.co/papers/2612.13841",
+   "edition": "2026-12-21",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "weights",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+   "summary": "Modelo AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF (image-text-to-text). Etiquetas: gguf, llama.cpp, speculative-decoding, dflash2, muse, muse-glimmer, meta-models, quantized, conversational, atomic-chat, uncensored, abliteration",
+   "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+   "edition": "2026-12-21",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "gguf",
+    "llama.cpp",
+    "speculative-decoding",
+    "dflash2",
+    "muse",
+    "muse-glimmer",
+    "meta-models",
+    "quantized"
+   ],
+   "fit": "só CPU/offload",
+   "bancada": "n/a"
+  },
+  {
+   "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.25872",
+   "edition": "2026-12-21",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "llm",
+    "language model",
+    "weights",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Power Grid Representation for Large Language Models: A Case Study on Voltage Control",
+   "summary": "Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance.",
+   "url": "https://arxiv.org/abs/2612.29486",
+   "edition": "2026-12-21",
+   "topic": "llm",
+   "topic_label": "LLMs — modelos & pesos",
+   "tags": [
+    "paper",
+    "llm",
+    "language model",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Admissible Over Winning: Rational Reactive Synthesis in Robotics",
+   "summary": "Reactive synthesis is a framework for synthesizing strategies for robots from high-level (task) requirements to interact with dynamic environments. This is typically achieved through modeling the interaction as a 2-player reachability game and computing a winning strategy.",
+   "url": "https://arxiv.org/abs/2612.29641",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "robotics",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
+   "summary": "General-purpose humanoid loco-manipulation in human environments demands large-scale, diverse whole-body interaction data with dexterous hand-object contact.",
+   "url": "https://arxiv.org/abs/2612.29980",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "humanoid",
+    "teleoperation",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs",
+   "summary": "Dexterous manipulation requires coordinating arm transport, wrist rotation, and finger articulation through contact, where minor pre-contact errors often cause grasp misses or stalls.",
+   "url": "https://arxiv.org/abs/2612.29869",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "vla",
+    "isaac",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+   "summary": "Vision-language-action models can perform diverse manipulation tasks but tend to forget previously learned skills when learning new behaviors.",
+   "url": "https://arxiv.org/abs/2612.29539",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
+   "summary": "World-model humanoid trackers can now train on a single GPU, yet their dynamics models rely on privileged simulator states and cannot be used onboard to diagnose latency, hardware wear, or unmodeled payloads.",
+   "url": "https://arxiv.org/abs/2612.29589",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "humanoid",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots",
+   "summary": "Robot morphology shapes how people perceive, relate to, and interact with robots, yet most systematic research on design-driven perception has focused on human-likeness.",
+   "url": "https://arxiv.org/abs/2612.29766",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "On the Time and Energy Optimality Trade-offs in Zero Vibration Input Shaping Design Problems",
+   "summary": "This paper addresses the inherent trade-off between time and energy/spectral optimality in the design of zero-vibration input shapers.",
+   "url": "https://arxiv.org/abs/2612.30932",
+   "edition": "2026-12-21",
+   "topic": "edge",
+   "topic_label": "Edge AI & Embarcados",
+   "tags": [
+    "paper",
+    "npu",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+   "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm.",
+   "url": "https://huggingface.co/papers/2612.31262",
+   "edition": "2026-12-21",
+   "topic": "maker",
+   "topic_label": "Maker & Impressão 3D",
+   "tags": [
+    "pcb",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Deep Splitting for the Filtering Equations of Regime-Switching Diffusions, with an Application to Power System State Estimation under Hidden Line Outages",
+   "summary": "Filtering a diffusion that is modulated by a hidden finite-state Markov chain and observed discretely in noise requires, between observations, the solution of a system of coupled Fokker--Planck equations, one per regime.",
+   "url": "https://arxiv.org/abs/2612.29795",
+   "edition": "2026-12-21",
+   "topic": "multimodal",
+   "topic_label": "Voz, Imagem & Multimodal",
+   "tags": [
+    "paper",
+    "diffusion",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Can Video Generation Models Really Learn to Reason?",
+   "summary": "",
+   "url": "https://huggingface.co/papers/2612.19990",
+   "edition": "2026-12-21",
+   "topic": "multimodal",
+   "topic_label": "Voz, Imagem & Multimodal",
+   "tags": [
+    "video generation",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.29751",
+   "edition": "2026-12-21",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "benchmark",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.30355",
+   "edition": "2026-12-21",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "benchmark"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.29567",
+   "edition": "2026-12-21",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "benchmark"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.29452",
+   "edition": "2026-12-21",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "benchmark"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.29796",
+   "edition": "2026-12-21",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "benchmark"
+   ],
+   "fit": "cabe com quantização",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.29871",
+   "edition": "2026-12-21",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.29801",
+   "edition": "2026-12-21",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "we propose",
+    "benchmark"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation",
+   "summary": "World-action models (WAMs) have shown promise for embodied intelligence, but their core value lies in the latent representations learned through prediction rather than explicit future imagination.",
+   "url": "https://arxiv.org/abs/2612.29886",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.29956",
+   "edition": "2026-12-21",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "bambu lab p2s"
+   ],
+   "fit": "cabe",
+   "bancada": "faço já"
+  },
+  {
+   "title": "gaitOS: a ROS 2 framework for legged robots (Go2, R1, NAO) with MuJoCo, Gazebo, vendor interface emulation and learned policies",
+   "summary": "Hi everyone, I’d like to share gaitos, an open-source ROS 2 framework for legged robots that I have been working on: GitHub - juanscelyg/gaitos: ROS 2 framework for legged robots.",
+   "url": "https://discourse.openrobotics.org/t/gaitos-a-ros-2-framework-for-legged-robots-go2-r1-nao-with-mujoco-gazebo-vendor-interface-emulation-and-learned-policies/61303",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "ros 2",
+    "ros2",
+    "humanoid",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.29491",
+   "edition": "2026-12-21",
+   "topic": "investigacao",
+   "topic_label": "Investigação",
+   "tags": [
+    "paper",
+    "benchmark",
+    "bambu lab p2s"
+   ],
+   "fit": "só CPU/offload",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Robotics & autonomy contractor for hire: GNSS-denied navigation, SLAM, state estimation, planning",
+   "summary": "I have over a decade of robotics experience across Defence, Nuclear and Agriculture, delivering field-ready robotic systems with companies in the UK, UAE and EU, and I’m now taking on contract work.",
+   "url": "https://discourse.openrobotics.org/t/robotics-autonomy-contractor-for-hire-gnss-denied-navigation-slam-state-estimation-planning/61272",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "robot",
+    "robotics",
+    "ros2",
+    "isaac",
+    "bambu lab p2s"
+   ],
+   "fit": "n/a",
+   "bancada": "faço já"
+  },
+  {
+   "title": "Hyper-Dynamic Robot Manipulation",
+   "summary": "Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succeed at these tasks requires a similar process.",
+   "url": "https://arxiv.org/abs/2612.29536",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "teleoperation"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids",
+   "summary": "Humanoid robots are increasingly considered for older-adult care, but their value depends on how they support everyday activities without compromising safety, personal choice, or human relationships.",
+   "url": "https://arxiv.org/abs/2612.29852",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "humanoid"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models",
+   "summary": "Vision-language-action (VLA) models offer strong behavioral priors for robotic manipulation, but contact-rich tasks demand rapid feedback that infrequent visual policy updates cannot readily provide.",
+   "url": "https://arxiv.org/abs/2612.30045",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "vla"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
+   "title": "Beyond Physical Harm: Towards a Conceptual Framework for Holistic Safety for Robots in Dementia Care",
+   "summary": "Robots are increasingly proposed to support people living with dementia. However, safety in human-robot interaction (HRI) is still largely defined as the prevention of physical harm.",
+   "url": "https://arxiv.org/abs/2612.30069",
+   "edition": "2026-12-21",
+   "topic": "robotica",
+   "topic_label": "Robótica & Embodied AI",
+   "tags": [
+    "paper",
+    "robot",
+    "robotics"
+   ],
+   "fit": "n/a",
+   "bancada": "só acompanhar"
+  },
+  {
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
    "summary": "In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation. We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm.",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Dispatch Local — segunda-feira, 21 de dezembro de 2026</title>
+<meta name="description" content="esphome 2026.12.2">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow"><link rel="icon" href="data:,">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/dispatch.css?v=728811bfbd">
+<link rel="alternate" type="application/rss+xml" title="O Dispatch Local" href="../../feed.xml">
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<header class="masthead">
+  <div class="masthead__top">
+    <span>LLMs, Robótica e Maker — da bancada para a bancada</span>
+    <nav aria-label="Páginas"><a href="../../index.html">Última edição</a> · <a href="../../arquivo.html">Arquivo</a> · <a href="../../feed.xml">RSS</a></nav>
+  </div>
+  <p class="masthead__title"><a href="../../index.html">O Dispatch Local</a></p>
+<div class="masthead__meta">
+  <span>Segunda-feira, 21 de dezembro de 2026</span>
+  <span>Edição diária · N.º 9</span>
+  <span>35 notícias</span>
+</div>
+</header>
+<nav class="sections" aria-label="Cadernos">
+  <ul>
+<li><a href="#manchete">Manchete</a></li><li><a href="#cabe-na-tua-maquina">Cabe na tua máquina</a></li><li><a href="#llm">LLMs — modelos &amp; pesos</a></li><li><a href="#robotica">Robótica &amp; Embodied AI</a></li><li><a href="#edge">Edge AI &amp; Embarcados</a></li><li><a href="#maker">Maker &amp; Impressão 3D</a></li><li><a href="#multimodal">Voz, Imagem &amp; Multimodal</a></li><li><a href="#investigacao">Investigação</a></li><li><a href="#radar">Radar</a></li>  </ul>
+</nav>
+<main id="conteudo" tabindex="-1">
+<section id="manchete" class="lead" aria-labelledby="manchete-t">
+  <p class="kicker" id="manchete-t">Manchete · Homelab &amp; Casa Inteligente</p>
+  <h1 class="lead__title"><a href="https://github.com/esphome/esphome/releases/tag/2026.12.2" rel="noopener">esphome 2026.12.2</a></h1>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="lead__summary dropcap" lang="en">- [esp32_ble] Keep the BLE memory on Arduino 4 esphome#24451 by @bdraco - [core] Stop the uninitialized warning in the entity state update on newer GCC esphome#24453 by @bdraco - [mdns] Bump espressif/mdns to 1.16.1 esphome#24484 by @nliaudat - [core] Replace invalid UTF-8 when…</p>  <p class="byline">esphome/esphome · <time datetime="2026-12-20T23:53:06+00:00">20 dez. 23:53</time></p>
+</section>
+
+<section id="cabe-na-tua-maquina" class="section" aria-labelledby="cabe-na-tua-maquina-t">
+  <h2 class="section__title" id="cabe-na-tua-maquina-t">Cabe na tua máquina</h2>
+<p class="section__note">Executável numa RTX 3060 de 12 GB. Os valores de VRAM são estimativas heurísticas.</p>  <div class="columns">
+<article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.30317" rel="noopener">Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~7.0 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-17T19:00:00+00:00">17 dez. 19:00</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.30467" rel="noopener">Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~6.5 GB (est.)</span><span class="badge badge--bench">faço já</span><span class="badge badge--claim">alegado</span></p>
+<p class="story__summary" lang="en">Does weight averaging of fine-tuned language models genuinely combine each parent&#39;s specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts?</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-17T19:00:00+00:00">17 dez. 19:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.30448" rel="noopener">PITA: Unified Multimodal Flow Modeling in Raw Pixel Space</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe · ~5.6 GB (est.)</span><span class="badge badge--bench">faço já</span><span class="badge badge--claim">alegado</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-17T19:00:00+00:00">17 dez. 19:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.28879" rel="noopener">Native-RUA: Learning to Use Robots Beyond Action Policies</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~7.2 GB (est.)</span><span class="badge badge--bench">faço já</span><span class="badge badge--claim">não verificado</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-16T19:00:00+00:00">16 dez. 19:00</time></p>
+</article>  </div>
+</section>
+<section id="llm" class="section" aria-labelledby="llm-t">
+  <h2 class="section__title" id="llm-t">LLMs — modelos &amp; pesos <a class="section__more" href="../../temas/llm.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.13841" rel="noopener">Cloning Atari Worlds: Learning Games in the Weights</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-17T19:00:00+00:00">17 dez. 19:00</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF" rel="noopener">AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">só CPU/offload · ~21.7 GB (est.)</span></p>
+<p class="story__summary" lang="en">Modelo AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF (image-text-to-text). Etiquetas: gguf, llama.cpp, speculative-decoding, dflash2, muse, muse-glimmer, meta-models, quantized, conversational, atomic-chat, uncensored, abliteration</p>  <p class="byline">Hugging Face — modelos em trending · <time datetime="2026-12-18T22:33:28+00:00">18 dez. 22:33</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.25872" rel="noopener">Can Weight-Space Programming Replace GRPO for LLM Post-Training?</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-15T19:00:00+00:00">15 dez. 19:00</time></p>
+</article><article class="story" data-topic="llm">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29486" rel="noopener">Power Grid Representation for Large Language Models: A Case Study on Voltage Control</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">alegado</span></p>
+<p class="story__summary" lang="en">Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance.</p>  <p class="byline">arXiv eess.SY · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article>  </div>
+</section>
+<section id="robotica" class="section" aria-labelledby="robotica-t">
+  <h2 class="section__title" id="robotica-t">Robótica &amp; Embodied AI <a class="section__more" href="../../temas/robotica.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29641" rel="noopener">Admissible Over Winning: Rational Reactive Synthesis in Robotics</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">não verificado</span></p>
+<p class="story__summary" lang="en">Reactive synthesis is a framework for synthesizing strategies for robots from high-level (task) requirements to interact with dynamic environments. This is typically achieved through modeling the interaction as a 2-player reachability game and computing a winning strategy.</p>  <p class="byline">arXiv cs.RO · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29980" rel="noopener">InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">teleoperação</span><span class="badge badge--claim">demonstração editada</span></p>
+<p class="story__summary" lang="en">General-purpose humanoid loco-manipulation in human environments demands large-scale, diverse whole-body interaction data with dexterous hand-object contact.</p>  <p class="byline">arXiv cs.RO · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29869" rel="noopener">DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">não verificado</span></p>
+<p class="story__summary" lang="en">Dexterous manipulation requires coordinating arm transport, wrist rotation, and finger articulation through contact, where minor pre-contact errors often cause grasp misses or stalls.</p>  <p class="byline">arXiv cs.RO · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29539" rel="noopener">STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">não verificado</span></p>
+<p class="story__summary" lang="en">Vision-language-action models can perform diverse manipulation tasks but tend to forget previously learned skills when learning new behaviors.</p>  <p class="byline">arXiv cs.RO · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29589" rel="noopener">ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">World-model humanoid trackers can now train on a single GPU, yet their dynamics models rely on privileged simulator states and cannot be used onboard to diagnose latency, hardware wear, or unmodeled payloads.</p>  <p class="byline">arXiv cs.RO · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="robotica">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29766" rel="noopener">Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Robot morphology shapes how people perceive, relate to, and interact with robots, yet most systematic research on design-driven perception has focused on human-likeness.</p>  <p class="byline">arXiv cs.RO · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article>  </div>
+</section>
+<section id="edge" class="section" aria-labelledby="edge-t">
+  <h2 class="section__title" id="edge-t">Edge AI &amp; Embarcados <a class="section__more" href="../../temas/edge.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="edge">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.30932" rel="noopener">On the Time and Energy Optimality Trade-offs in Zero Vibration Input Shaping Design Problems</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">This paper addresses the inherent trade-off between time and energy/spectral optimality in the design of zero-vibration input shapers.</p>  <p class="byline">arXiv eess.SY · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article>  </div>
+</section>
+<section id="maker" class="section" aria-labelledby="maker-t">
+  <h2 class="section__title" id="maker-t">Maker &amp; Impressão 3D <a class="section__more" href="../../temas/maker.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="maker">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.31262" rel="noopener">PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span><span class="badge badge--claim">alegado</span></p>
+<p class="story__summary" lang="en">While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm.</p>  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-17T19:00:00+00:00">17 dez. 19:00</time></p>
+</article>  </div>
+</section>
+<section id="multimodal" class="section" aria-labelledby="multimodal-t">
+  <h2 class="section__title" id="multimodal-t">Voz, Imagem &amp; Multimodal <a class="section__more" href="../../temas/multimodal.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29795" rel="noopener">Deep Splitting for the Filtering Equations of Regime-Switching Diffusions, with an Application to Power System State Estimation under Hidden Line Outages</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+<p class="story__summary" lang="en">Filtering a diffusion that is modulated by a hidden finite-state Markov chain and observed discretely in noise requires, between observations, the solution of a system of coupled Fokker--Planck equations, one per regime.</p>  <p class="byline">arXiv eess.SY · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="multimodal">
+  <h3 class="story__title"><a href="https://huggingface.co/papers/2612.19990" rel="noopener">Can Video Generation Models Really Learn to Reason?</a></h3>
+  <p class="badges"><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">Hugging Face — daily papers · <time datetime="2026-12-11T19:00:00+00:00">11 dez. 19:00</time></p>
+</article>  </div>
+</section>
+<section id="investigacao" class="section" aria-labelledby="investigacao-t">
+  <h2 class="section__title" id="investigacao-t">Investigação <a class="section__more" href="../../temas/investigacao.html">tema ›</a></h2>
+  <div class="columns">
+<article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29751" rel="noopener">Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~7.2 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">arXiv cs.CV · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.30355" rel="noopener">Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe · ~4.0 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">arXiv cs.CL · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29567" rel="noopener">TriAD: A Tri-Mode Autoregressive-Diffusion Language Model</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~6.5 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">arXiv cs.CL · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29452" rel="noopener">Glassbox for a Black Box: Probing Small LLMs&#39; Internal Signals for Better Verification and Reasoning</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~7.2 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">arXiv cs.LG · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29796" rel="noopener">Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe com quantização · ~5.8 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">arXiv cs.CV · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article><article class="story" data-topic="investigacao">
+  <h3 class="story__title"><a href="https://arxiv.org/abs/2612.29871" rel="noopener">Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints</a></h3>
+  <p class="badges"><span class="badge badge--hw" title="Estimativa para RTX 3060 12 GB">cabe · ~4.4 GB (est.)</span><span class="badge badge--bench">faço já</span></p>
+  <p class="byline">arXiv cs.CL · <time datetime="2026-12-21T05:00:00+00:00">21 dez. 05:00</time></p>
+</article>  </div>
+</section>
+
+
+<section id="radar" class="section" aria-labelledby="radar-t">
+  <h2 class="section__title" id="radar-t">Radar</h2>
+  <ul class="radar">
+<li><a href="https://arxiv.org/abs/2612.29801" rel="noopener">Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection</a> <span class="muted">— arXiv cs.CV</span></li><li><a href="https://arxiv.org/abs/2612.29886" rel="noopener">GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation</a> <span class="muted">— arXiv cs.RO</span></li><li><a href="https://arxiv.org/abs/2612.29956" rel="noopener">Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream</a> <span class="muted">— arXiv cs.CL</span></li><li><a href="https://discourse.openrobotics.org/t/gaitos-a-ros-2-framework-for-legged-robots-go2-r1-nao-with-mujoco-gazebo-vendor-interface-emulation-and-learned-policies/61303" rel="noopener">gaitOS: a ROS 2 framework for legged robots (Go2, R1, NAO) with MuJoCo, Gazebo, vendor interface emulation and learned policies</a> <span class="muted">— ROS Discourse</span></li><li><a href="https://arxiv.org/abs/2612.29491" rel="noopener">Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training</a> <span class="muted">— arXiv cs.LG</span></li><li><a href="https://discourse.openrobotics.org/t/robotics-autonomy-contractor-for-hire-gnss-denied-navigation-slam-state-estimation-planning/61272" rel="noopener">Robotics &amp; autonomy contractor for hire: GNSS-denied navigation, SLAM, state estimation, planning</a> <span class="muted">— ROS Discourse</span></li><li><a href="https://arxiv.org/abs/2612.29536" rel="noopener">Hyper-Dynamic Robot Manipulation</a> <span class="muted">— arXiv cs.RO</span></li><li><a href="https://arxiv.org/abs/2612.29852" rel="noopener">From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids</a> <span class="muted">— arXiv cs.RO</span></li><li><a href="https://arxiv.org/abs/2612.30045" rel="noopener">TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models</a> <span class="muted">— arXiv cs.RO</span></li><li><a href="https://arxiv.org/abs/2612.30069" rel="noopener">Beyond Physical Harm: Towards a Conceptual Framework for Holistic Safety for Robots in Dementia Care</a> <span class="muted">— arXiv cs.RO</span></li>  </ul>
+</section>
+
+</main>
+<footer class="colophon">
+<section class="editorial" aria-label="Rodapé editorial">
+  <h2>Rodapé editorial</h2>
+  <p>36 fontes consultadas · 193 itens analisados · 158 descartados ·
+sem LLM (só regras e resumos extrativos) · 37 s</p>
+<p>Fontes em falha: ggml-org/llama.cpp, vllm-project/vllm, sgl-project/sglang, turboderp-org/exllamav3, huggingface/transformers, pytorch/pytorch, NVIDIA/TensorRT-LLM, huggingface/lerobot, google-deepmind/mujoco, isaac-sim/IsaacLab, Genesis-Embodied-AI/Genesis, ros2/ros2.</p>  <p class="muted">Marcadores: «não verificado» quando a fonte não esclarece se é autonomia real, teleoperação ou vídeo editado; «alegado» para resultados sem método. VRAM: estimativa (parâmetros × bits/8 × 1,15 + cache KV).</p>
+</section>
+  <p>O Dispatch Local · gerado localmente, sem rastreio nem CDN · <a href="../../arquivo.html">arquivo</a></p>
+</footer>
+</body>
+</html>

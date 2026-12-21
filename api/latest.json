@@ -1,69 +1,69 @@
 {
  "schema_version": 1,
- "edition_id": "2026-12-19",
+ "edition_id": "2026-12-21",
  "kind": "daily",
- "number": 8,
- "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-19/",
- "date": "2026-12-19",
- "date_long": "sábado, 19 de dezembro de 2026",
- "published_at": "2026-12-19T15:21:48.020142+00:00",
+ "number": 9,
+ "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-21/",
+ "date": "2026-12-21",
+ "date_long": "segunda-feira, 21 de dezembro de 2026",
+ "published_at": "2026-12-21T11:44:42.095861+00:00",
  "headline": {
-  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-  "topic": "edge",
-  "summary": "In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation. We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm."
+  "title": "esphome 2026.12.2",
+  "url": "https://github.com/esphome/esphome/releases/tag/2026.12.2",
+  "topic": "homelab",
+  "summary": "- [esp32_ble] Keep the BLE memory on Arduino 4 esphome#24451 by @bdraco - [core] Stop the uninitialized warning in the entity state update on newer GCC esphome#24453 by @bdraco - [mdns] Bump espressif/mdns to 1.16.1 esphome#24484 by @nliaudat - [core] Replace invalid UTF-8 when…"
  },
  "counts_por_caderno": {
-  "cabe": 3,
-  "llm": 6,
-  "robotica": 4,
+  "cabe": 4,
+  "llm": 4,
+  "robotica": 6,
   "edge": 1,
+  "maker": 1,
   "multimodal": 2,
-  "homelab": 2,
   "investigacao": 6,
   "manchete": 1,
   "radar": 10
  },
- "faco_ja": 23,
+ "faco_ja": 30,
  "top_items": [
   {
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "topic": "edge",
-   "score_geral": 82,
-   "fit_verdict": "cabe",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "topic": "llm",
-   "score_geral": 83,
-   "fit_verdict": "só CPU/offload",
-   "bancada_verdict": "n/a"
-  },
-  {
-   "title": "piper1-gpl v1.9.2",
-   "url": "https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.2",
-   "topic": "multimodal",
-   "score_geral": 74,
+   "title": "esphome 2026.12.2",
+   "url": "https://github.com/esphome/esphome/releases/tag/2026.12.2",
+   "topic": "homelab",
+   "score_geral": 84,
    "fit_verdict": "n/a",
    "bancada_verdict": "faço já"
   },
   {
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+   "url": "https://huggingface.co/papers/2612.30317",
    "topic": "llm",
-   "score_geral": 78,
-   "fit_verdict": "n/a",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-   "url": "https://huggingface.co/papers/2612.29446",
-   "topic": "investigacao",
-   "score_geral": 68,
+   "score_geral": 75,
    "fit_verdict": "cabe com quantização",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+   "url": "https://huggingface.co/papers/2612.30467",
+   "topic": "llm",
+   "score_geral": 71,
+   "fit_verdict": "cabe com quantização",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "Admissible Over Winning: Rational Reactive Synthesis in Robotics",
+   "url": "https://arxiv.org/abs/2612.29641",
+   "topic": "robotica",
+   "score_geral": 76,
+   "fit_verdict": "n/a",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
+   "url": "https://arxiv.org/abs/2612.29980",
+   "topic": "robotica",
+   "score_geral": 76,
+   "fit_verdict": "n/a",
    "bancada_verdict": "faço já"
   }
  ]
