@@ -2,6 +2,15 @@
  "schema_version": 1,
  "editions": [
   {
+   "edition_id": "2026-12-23",
+   "kind": "daily",
+   "number": 10,
+   "date": "2026-12-23",
+   "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-23/",
+   "items": 35,
+   "headline": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space"
+  },
+  {
    "edition_id": "2026-12-21",
    "kind": "daily",
    "number": 9,

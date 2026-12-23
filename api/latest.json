@@ -1,70 +1,69 @@
 {
  "schema_version": 1,
- "edition_id": "2026-12-21",
+ "edition_id": "2026-12-23",
  "kind": "daily",
- "number": 9,
- "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-21/",
- "date": "2026-12-21",
- "date_long": "segunda-feira, 21 de dezembro de 2026",
- "published_at": "2026-12-21T11:44:42.095861+00:00",
+ "number": 10,
+ "url": "https://dvdduarte.github.io/o-dispatch-local-site/edicoes/2026-12-23/",
+ "date": "2026-12-23",
+ "date_long": "quarta-feira, 23 de dezembro de 2026",
+ "published_at": "2026-12-23T12:26:08.919216+00:00",
  "headline": {
-  "title": "esphome 2026.12.2",
-  "url": "https://github.com/esphome/esphome/releases/tag/2026.12.2",
-  "topic": "homelab",
-  "summary": "- [esp32_ble] Keep the BLE memory on Arduino 4 esphome#24451 by @bdraco - [core] Stop the uninitialized warning in the entity state update on newer GCC esphome#24453 by @bdraco - [mdns] Bump espressif/mdns to 1.16.1 esphome#24484 by @nliaudat - [core] Replace invalid UTF-8 when…"
+  "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+  "url": "https://huggingface.co/papers/2612.35523",
+  "topic": "multimodal",
+  "summary": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance."
  },
  "counts_por_caderno": {
   "cabe": 4,
-  "llm": 4,
+  "llm": 6,
+  "inferencia": 1,
   "robotica": 6,
-  "edge": 1,
-  "maker": 1,
   "multimodal": 2,
-  "investigacao": 6,
+  "investigacao": 5,
   "manchete": 1,
   "radar": 10
  },
- "faco_ja": 30,
+ "faco_ja": 27,
  "top_items": [
   {
-   "title": "esphome 2026.12.2",
-   "url": "https://github.com/esphome/esphome/releases/tag/2026.12.2",
-   "topic": "homelab",
-   "score_geral": 84,
+   "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+   "url": "https://huggingface.co/papers/2612.35523",
+   "topic": "multimodal",
+   "score_geral": 79,
    "fit_verdict": "n/a",
    "bancada_verdict": "faço já"
   },
   {
-   "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
-   "url": "https://huggingface.co/papers/2612.30317",
-   "topic": "llm",
-   "score_geral": 75,
-   "fit_verdict": "cabe com quantização",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
-   "url": "https://huggingface.co/papers/2612.30467",
-   "topic": "llm",
-   "score_geral": 71,
-   "fit_verdict": "cabe com quantização",
-   "bancada_verdict": "faço já"
-  },
-  {
-   "title": "Admissible Over Winning: Rational Reactive Synthesis in Robotics",
-   "url": "https://arxiv.org/abs/2612.29641",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "topic": "robotica",
    "score_geral": 76,
    "fit_verdict": "n/a",
    "bancada_verdict": "faço já"
   },
   {
-   "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
-   "url": "https://arxiv.org/abs/2612.29980",
+   "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+   "url": "https://huggingface.co/papers/2612.35476",
+   "topic": "llm",
+   "score_geral": 74,
+   "fit_verdict": "não cabe",
+   "bancada_verdict": "faço já"
+  },
+  {
+   "title": "Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents",
+   "url": "https://arxiv.org/abs/2612.35882",
    "topic": "robotica",
    "score_geral": 76,
    "fit_verdict": "n/a",
    "bancada_verdict": "faço já"
+  },
+  {
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "url": "https://huggingface.co/papers/2612.37744",
+   "topic": "llm",
+   "score_geral": 77,
+   "fit_verdict": "só CPU/offload",
+   "bancada_verdict": "n/a"
   }
  ]
 }
